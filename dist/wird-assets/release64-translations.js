@@ -37,6 +37,36 @@
 ["أسئلة قصيرة لتثبيت الترتيب والمواضع","Short questions to fix order and positions","Questions courtes pour fixer l'ordre et les positions","Sırayı ve yerleri pekiştiren kısa sorular","Pertanyaan singkat untuk memantapkan urutan dan letak","ترتیب اور مقامات پختہ کرنے کے مختصر سوالات","Kurze Fragen, um Reihenfolge und Stellen zu festigen","Preguntas breves para afianzar el orden y las posiciones","Domande brevi per fissare ordine e posizioni","Perguntas curtas para fixar a ordem e as posições","简短问题，巩固顺序和位置","Maiikling tanong para tumibay ang pagkakasunod at mga posisyon"],
 ["أقسام الحفظ","Memorisation sections","Sections de mémorisation","Ezber bölümleri","Bagian hafalan","حفظ کے حصے","Lernbereiche","Secciones de memorización","Sezioni di memorizzazione","Seções de memorização","背记分类","Mga seksyon ng pagsasaulo"]];
 for(const [key,...values]of rows)langs.forEach((lang,i)=>{window.WirdTranslations[lang]??={};window.WirdTranslations[lang][key]=values[i]});
+/* French, Turkish, Indonesian and Urdu have no English fallback: these were shown in Arabic. */
+const rows2=[
+["ورد يومي","Objectif quotidien","Günlük hedef","Target harian","روزانہ ہدف"],
+["من أي موضع","Depuis n'importe quel passage","Herhangi bir yerden","Dari bagian mana saja","کسی بھی مقام سے"],
+["ختمة","Plan de lecture complète","Hatim planı","Rencana khatam","ختمِ قرآن کا منصوبہ"],
+["مدة الختمة","Durée du plan","Plan süresi","Durasi rencana","منصوبے کی مدت"],
+["يومي مرن","Quotidien souple","Esnek günlük","Harian fleksibel","لچکدار روزانہ"],
+["ورد محدد","Passage précis","Belirli bölüm","Rentang tertentu","متعین حصہ"],
+["ابدأ","Commencer","Başla","Mulai","شروع کریں"],
+["إدارة","Gérer","Yönet","Kelola","انتظام"],
+["وردي وتقدّمي","Mes objectifs et ma progression","Hedeflerim ve ilerlemem","Target dan kemajuanku","میرے اہداف اور پیش رفت"],
+["إغلاق لوحة الورد والتقدم","Fermer les objectifs et la progression","Hedefleri ve ilerlemeyi kapat","Tutup target dan kemajuan","اہداف اور پیش رفت بند کریں"],
+["متابعة القراءة","Reprendre la lecture","Okumaya devam et","Lanjutkan membaca","پڑھنا جاری رکھیں"],
+["بداية الحزب","Début du hizb","Hizbin başı","Awal hizb","حزب کا آغاز"],
+["ربع الحزب","Quart de hizb","Hizbin çeyreği","Seperempat hizb","ربع حزب"],
+["نصف الحزب","Demi-hizb","Hizbin yarısı","Setengah hizb","نصف حزب"],
+["ثلاثة أرباع الحزب","Trois quarts de hizb","Hizbin dörtte üçü","Tiga perempat hizb","تین چوتھائی حزب"],
+["بيانات صفحة المصحف","Détails de la page du Coran","Mushaf sayfası bilgileri","Detail halaman mushaf","مصحف کے صفحے کی تفصیل"],
+["ليل","Nuit","Gece","Malam","رات"],
+["توقيتات الآيات غير متاحة لهذا التسجيل؛ أزرار السور تعمل.","Les minutages des versets ne sont pas disponibles pour cet enregistrement ; les boutons des sourates fonctionnent.","Bu kayıt için ayet zamanlamaları yok; sure düğmeleri çalışır.","Waktu ayat tidak tersedia untuk rekaman ini; tombol surah tetap berfungsi.","اس ریکارڈنگ کے لیے آیات کے اوقات دستیاب نہیں؛ سورت کے بٹن کام کرتے ہیں۔"],
+["اختر قارئًا بتوقيتات آيات لبدء الورد من موضعه","Choisissez un récitateur avec minutage des versets pour commencer au passage prévu","Planlanan yerden başlamak için ayet zamanlaması olan bir kari seçin","Pilih qari yang memiliki waktu ayat untuk mulai dari bagian yang direncanakan","منصوبہ بند مقام سے شروع کرنے کے لیے آیات کے اوقات والا قاری چنیں"],
+["نحو","Environ","Yaklaşık","Sekitar","تقریباً"],
+["إنجاز ورد اليوم","Progression du jour","Bugünkü hedef ilerlemesi","Kemajuan target hari ini","آج کے ہدف کی پیش رفت"],
+["عرض تفاعلي بخط بديل؛ تعذّر تحميل خط الصفحة.","Texte interactif dans une police de remplacement ; la police de la page n'a pas pu se charger.","Alternatif yazı tipiyle etkileşimli metin; sayfa yazı tipi yüklenemedi.","Teks interaktif dengan font pengganti; font halaman tidak dapat dimuat.","متبادل فونٹ میں انٹرایکٹو متن؛ صفحے کا فونٹ لوڈ نہیں ہو سکا۔"],
+["آيات","Versets","Ayetler","Ayat","آیات"],
+["٧ أيام","7 jours","7 gün","7 hari","۷ دن"],
+["إخفاء النص","Masquer le texte","Metni gizle","Sembunyikan teks","متن چھپائیں"]];
+for(const [key,...values]of rows2)["fr","tr","id","ur"].forEach((lang,i)=>{window.WirdTranslations[lang][key]=values[i]});
+/* Urdu writes surah and reciter names in Arabic script with Urdu spelling. */
+Object.assign(window.WirdTranslations.ur,{"هود":"ہود","يوسف":"یوسف","الكهف":"الکہف","طه":"طٰہٰ","الأنبياء":"الانبیاء","الحج":"الحج","يس":"یٰس","محمد":"محمد","ق":"ق","القمر":"القمر","الرحمن":"الرحمٰن","الصف":"الصف","الملك":"الملک","نوح":"نوح","القيامة":"القیامۃ","الليل":"اللیل","الشرح":"الشرح","القدر":"القدر","الناس":"الناس","أحمد بن علي العجمي":"احمد بن علی العجمی","إدريس أبكر":"ادریس ابکر","خالد الجليل":"خالد الجلیل","سعود الشريم":"سعود الشریم","فارس عباد":"فارس عباد","محمد أيوب":"محمد ایوب","بندر بليله":"بندر بلیلہ","رعد محمد الكردي":"رعد محمد الکردی","صداقت علي":"صداقت علی","مزمل حسب الله":"مزمل حسب اللہ"});
 /* Filipino: the memorisation hub title fell back to English. */
 window.WirdTranslations.fil['احفظ وراجع']='Magsaulo at magbalik-aral';
 /* Filipino: long words get a soft hyphen, so a narrow card breaks them at a syllable with a visible hyphen instead of mid-letter. */

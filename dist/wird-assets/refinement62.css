@@ -83,4 +83,6 @@
 :root:is(:lang(ar),:lang(ur)) .practice-tabs{grid-template-columns:repeat(4,auto)!important;justify-content:space-between!important}
 :root:is(:lang(ar),:lang(ur)) .practice-tabs>*{overflow-wrap:normal!important;word-break:normal!important}
 :root:is(:lang(ar),:lang(ur)) .practice-tabs>*{padding-inline:10px!important}
+/* V64: bottom-bar labels in Latin-script languages (Vortragen, Memorizar) are one word wider than the 70px tab at the large size; keep them on one line. */
+:root:not(:lang(ar)):not(:lang(ur)):not(:lang(zh)) .app-bottom-nav [data-bottom-view] span{white-space:nowrap!important;overflow-wrap:normal!important;word-break:normal!important;font-size:min(1em,12px)!important;letter-spacing:-.01em}
 }
