@@ -76,5 +76,11 @@
 :root #readerDock[data-mode=recite] #dockTitle :is(strong,small){white-space:nowrap!important;overflow-wrap:normal}
 :root #readerDock[data-mode=recite] #dockPeek:not([hidden]){width:auto!important;min-height:40px!important}
 :root #readerDock[data-mode=recite] #dockPeek span{overflow-wrap:normal}
+/* Listening: the reciter's name and position take the width they need instead of truncating in a 230px column. */
+:root .reader-primary #readerDock:not([data-mode=recite]):not([data-mode=memorize]){max-width:min(800px,calc(100% - 32px))!important;grid-template-columns:auto minmax(330px,1fr)!important}
 }
+/* V64: Arabic and Urdu section tabs size to their labels, so a two-word tab does not wrap beside short ones. */
+:root:is(:lang(ar),:lang(ur)) .practice-tabs{grid-template-columns:repeat(4,auto)!important;justify-content:space-between!important}
+:root:is(:lang(ar),:lang(ur)) .practice-tabs>*{overflow-wrap:normal!important;word-break:normal!important}
+:root:is(:lang(ar),:lang(ur)) .practice-tabs>*{padding-inline:10px!important}
 }
