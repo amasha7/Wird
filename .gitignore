@@ -6,5 +6,6 @@ research/tajweed/chapter-*.json
 .local-quranlab/
 dist/wird-assets/quranlab-config.js
 .agents/skills/quranlab-sdk/quranlab-sdk.checked
+.claude/skills/quranlab-sdk/quranlab-sdk.checked
 
 dist/_dev-vectors.json

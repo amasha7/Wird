@@ -53,8 +53,9 @@ model versions, from V4.1 on, ship only encrypted, for SDK 4.0.
   answer that failed is `download_failed`. Where the app shows a message for these, the right words are "connect to
   the internet and try again" and "try again later". Every failure is reported to Quran Lab and shown on the app's
   Problems tab: there is nothing to wire, and no option for it.
-- **Recited ayahs.** The SDK counts them by itself. Keep the project's `session.reportRecited` calls: they are the
-  fallback. Its outcome arguments (the app's own judgement of the range) are added only when the developer wants
+- **Recited ayahs.** The SDK counts them by itself. Keep the project's `session.reportRecited` calls, and where the
+  app knows the ayah of a take but has no call yet, add one (Rules, "Recited ayahs": one search per take, never a
+  search of your own built for this). Its outcome arguments (the app's own judgement of the range) are added only when the developer wants
   those figures in the portal, with the names the installed README gives.
 - **Asking to share** comes later and less often: never in the 24 hours after the install or the update, never before
   the third completed session, and only at the end of a good session. `client.sharing.ask()` shows nothing when no

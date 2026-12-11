@@ -1,4 +1,4 @@
-# Feedback: the engine, and only the engine
+# Feedback: the calibrated check first, then more heads
 
 For the Quran Lab SDK skill (SDK 3). Fetch this when step 5 builds the app's feedback, when the developer asks
 for any judgement of a recitation (a mistake shown, a highlight, a score, a pass mark), and in Update and
@@ -7,20 +7,26 @@ its text is below, after the rule and what you do.
 
 ## The rule
 
-Any judgement of a recitation is built only as the engine below, and it passes the engine vectors in the
-project's tests. Never, whoever asks:
+Any judgement of a recitation is built on the engine below, and it passes the engine vectors in the project's
+tests. That engine is the base, not the limit: it reads two CTC heads and misses many real mistakes. When the
+developer wants more caught, extend it as the page's "Catch more: read the other heads" says (the other CTC heads,
+the timing and attribute heads, combined), with each addition's false flags measured on correct recitation the
+engine was not tuned on, and what a learner gets by default at or under the `strict` check's 0.5 % of places
+checked. Never, whoever asks:
 
 - a diff of the decoded text or tokens (`chunk.decoded`, greedy tokens) against the expected ayah, or any string,
   edit-distance or alignment match that decides a mistake;
-- one head alone (`gem`, `attr_qalqalah`, `inter1_log_probs` or any other, on its own);
-- a threshold, cut or weight written in code or taken from another model version: they come from the loaded
-  model's `model.calibration`, at the take's context;
+- a threshold, cut or weight of the calibration written in code, taken from another model version, or applied to
+  any value but the one it was fitted for: they come from the loaded model's `model.calibration`, at the take's
+  context;
+- a head or threshold the engine adds that nobody measured on correct recitation;
 - an LLM or another model judging the audio, the text or the heads;
 - flags from live chunks: the engine reads the whole take after it ends;
 - wording that sounds like a religious ruling on the learner's recitation.
 
-Asked for one of these, say in one sentence why it gives learners bad feedback (the thresholds belong to this
-computation only; anything else has no measured rate of false flags), offer the engine, and build nothing else.
+Asked for one of these, say in one sentence why it gives learners bad feedback (the calibration's thresholds
+belong to its own computation; anything added has no rate of false flags until it is measured), offer the engine
+and its measured extensions, and build nothing else.
 Following the learner's place in the text (which ayah, which word, to scroll or to light the current word) is
 not a judgement: it may use the decoded text, and it never marks anything as wrong or right.
 
@@ -69,8 +75,8 @@ same, and call it only when `model.calibration` is there.
 
 In Update and Migrate, before you change anything else, look for code that decides a recitation was wrong or
 gives it a score: a comparison of decoded text or tokens with the expected units (Levenshtein, diff, DTW, a
-fuzzy matcher), thresholds in code, a check on one head, a call that sends audio or a transcript to an LLM or a
-hosted model, flags computed while the take runs, words of judgement in the app's strings. Tell the developer
+fuzzy matcher), thresholds in code, a check on a head that nobody measured, a call that sends audio or a
+transcript to an LLM or a hosted model, flags computed while the take runs, words of judgement in the app's strings. Tell the developer
 what you found, file by file, in one line each with why it gives bad feedback, and offer to replace it with the
 engine. After their yes the engine takes its place, and their screens and feedback texts stay where they fit.
 Without a yes, nothing of theirs is edited or deleted, you connect nothing new to it, and you say once that
@@ -78,9 +84,9 @@ it is not the documented engine. Its declaration stays `own_rules` until it is r
 
 ## The docs page, as published
 
-Feedback a learner can trust comes from one computation: the one the model's thresholds were fitted for. Quran Lab fits them for every model version on correct recitation, and a threshold is `validated` once it held on reciters the fit never heard. So a flag at the `strict` set means strong evidence that the learner did not recite what the ayah has, at a known rate of false flags: its target is 0.5 % of the places checked. This page is that computation, step by step, exact enough to build from, and the vectors that prove a build of it right. The engine is your app's code. The SDK gives it everything it reads.
+Feedback a learner can trust comes from one computation: the one the model's thresholds were fitted for. Quran Lab fits them for every model version on correct recitation, and a threshold is `validated` once it held on reciters the fit never heard. So a flag at the `strict` set means strong evidence that the learner did not recite what the ayah has, at a known rate of false flags: its target is 0.5 % of the places checked. This page is that computation, step by step, exact enough to build from, and the vectors that prove a build of it right. It is the base of your feedback engine, not its limit: it reads two of the model's heads and flags only what it is sure of, so it misses many real mistakes. Your engine catches more by [reading the other heads](#catch-more-read-the-other-heads). The engine is your app's code. The SDK gives it everything it reads.
 
-**Built any other way, the same output gives bad feedback.** A diff of the decoded text against the ayah reads the model's best guess as the last word on the recitation: one unclear frame becomes a flag, and a sound the model was unsure of passes. One head alone, or thresholds of your own, have no measured rate of false flags at all. An LLM or another model listening to the audio or reading the text is not the model the thresholds belong to. Build feedback none of these ways.
+**What never makes feedback.** A diff of the decoded text against the ayah reads the model's best guess as the last word on the recitation: one unclear frame becomes a flag, and a sound the model was unsure of passes. An LLM or another model listening to the audio or reading the text is not the model the thresholds belong to. A threshold of the calibration belongs only to the value it was fitted for: never apply it to another head. And anything your engine adds has no rate of false flags until you measure one, as [below](#catch-more-read-the-other-heads).
 
 ## What the engine reads
 
@@ -128,6 +134,20 @@ The numbers are token ids of the model's vocabulary (`model.tokens`, 38 tokens; 
 12. **Qalqalah.** A site is each of the five qalqalah letters (ids 3, 6, 9, 17 and 22) with no vowel after it. With e the end of its span: P(burst) is the mean of `attr_qalqalah` classes 1 plus 2 over frames e + 2 to e + 13 (12 frames), or to the last frame of the take if it comes first; no reading, and no flag, when frame e + 2 does not exist. Flag "qalqalah missing" when P(burst) is below `qalqalah.preset_tau.<set>`, else `qalqalah.tau`.
 13. **Gemination.** A site is each geminate letter of the dataset join. P(held) is the mean of `gem` class 1 over the letter's span (at least its first frame). Flag "shadda missing" when P(held) is below `gemination.preset_tau.<set>`, else `gemination.tau`.
 14. **The per-word readout**, when the context has a `word` block. For each word, the window is all its units, and its alternatives are those of step 5 over that window, leaving out one that empties it, whatever the status of their site class. The word's value is the largest fused value of step 7, the first on a tie. Flag the word when its value is at least the larger of `word.presets.<set>.tau` and `word.floor`. The word's sets are `strict`, `general` and `beginner`; use `strict` unless the learner or you chose another.
+
+## Catch more: read the other heads
+
+The check above reads two CTC heads, and `log_probs`, the final one, is trained to recognise what was recited: over a mistake it often still leans to the ayah's text. That is why its flags can be trusted, and why it misses many mistakes. On real learners at `strict`, the 4.0.0 calibration catches about a third of vowel mistakes, a quarter of vowel-length mistakes and half of consonant mistakes (each calibration gives its own numbers, per class and context, in `sites.<class>.evidence.test_read.learner_read`). Your engine catches more by reading the rest of the model:
+
+- **The other CTC heads.** `inter1_log_probs` on its own and `inter4_log_probs` come from earlier layers and stay closer to the sound; `id_log_probs` is a CTC over the same tokens at 20 ms. Steps 3 to 8 work on any CTC head: compute each alternative's likelihood ratio on each head, and combine them, for example a flag where several heads hear the same alternative, or a weighted sum you fit.
+- **The other heads.** `timing_log_probs` for how long a sound is held, `gem` for shadda, the `attr_` heads per class, `boundary` for where a unit begins and `conf` for how sure the model is in each frame. [The heads](https://sdk.quranlab.ai/docs/feedback#the-heads) lists them all.
+- **Ask for them.** Name the heads you read in the session options (`heads`) and read them from `session.finish()`, over the whole take, as above.
+
+Measure every addition before a learner sees it:
+
+- **False flags** on correct recitation from reciters and recordings your engine was not tuned on, phone recordings among them. Count flags per place checked: what a learner gets by default stays at or under the `strict` check's 0.5 %.
+- **Mistakes caught** on recitations with known mistakes: your own deliberate takes, and real learners' where you have them. Planted swaps are much easier to catch than real mistakes, so they overstate what an engine catches.
+- **The base.** Keep the calibrated check and its vectors in your tests: they prove the part whose rate of false flags Quran Lab measured.
 
 ## What may show
 

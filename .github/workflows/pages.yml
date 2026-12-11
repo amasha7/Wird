@@ -32,9 +32,14 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
-      # The V4 client key is origin-bound and never committed; publish the empty placeholder.
-      - name: Write empty Quran Lab config
-        run: printf '/* Configure an origin-bound Quran Lab web client key locally. */\nwindow.WIRD_QURANLAB_KEY="";\n' > dist/wird-assets/quranlab-config.js
+      # The web key is public by design and locked to its origins, but it is never committed:
+      # it comes from the repository secret QURANLAB_KEY. Without the secret V4 stays off.
+      - name: Write Quran Lab config
+        env:
+          QURANLAB_KEY: ${{ secrets.QURANLAB_KEY }}
+        run: |
+          if [ -n "$QURANLAB_KEY" ]; then python3 tools/build-quranlab-config.py production
+          else printf 'window.WIRD_QURANLAB_KEY="";\n' > dist/wird-assets/quranlab-config.js; fi
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
