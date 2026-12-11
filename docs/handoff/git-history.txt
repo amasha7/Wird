@@ -1,0 +1,72 @@
+4898d1b 2026-11-29T16:20:50+03:00 Honor hidden preview state and restore compact listening dock
+19e05f3 2026-11-29T13:10:30+03:00 Separate faint preview from hints and adapt interface typography by language
+8e5f570 2026-11-29T12:31:31+03:00 Improve tajweed lesson cards, listening continuity and daily goal activity
+9c8df77 2026-11-26T18:06:56+03:00 Add calibrated tajweed beta and organize learning and previous review
+daa19a2 2026-11-26T15:01:19+03:00 Add tajweed learning guide with coloured examples and original audio
+f677976 2026-11-26T14:44:49+03:00 Size dialogs to content and add page and multi-surah scope indexes
+0abd67f 2026-11-26T14:17:24+03:00 Simplify recitation review and localize before opening reader
+5667fb5 2026-11-25T16:03:34+03:00 Add dedicated voice test cards, readable evidence and clear side controls
+3100ebd 2026-11-25T15:38:03+03:00 Increase frosted glass transparency while retaining readable foregrounds
+866b1e0 2026-11-25T15:36:57+03:00 Use a compact round gradient playback control
+0f99a67 2026-11-25T15:36:01+03:00 Center the compact reciter and verse heading
+b0703e6 2026-11-25T15:35:45+03:00 Simplify reader, cumulative daily plans, scoped voice review and optional tajweed
+4b46486 2026-11-25T11:29:18+03:00 Restore width-fitted Mushaf and credit reading by foreground page time
+6058757 2026-11-25T11:08:05+03:00 Archive optional features and old ASR engines; focus home on recitation
+e831676 2026-11-24T23:37:41+03:00 Keep navigation accessible and simplify paged practice menus and error reports
+1925de5 2026-11-24T23:01:59+03:00 Resume past a doubtful penultimate word from final-word context
+b4272e3 2026-11-24T23:00:14+03:00 Add recitation and memorization hubs with continuous gap recovery
+3615db5 2026-11-24T21:30:03+03:00 Make Quran-Lab recitation the default and add memorization practice
+074fbc8 2026-11-24T17:34:36+03:00 Add isolated on-device Quran-Lab recitation experiment
+efd4382 2026-11-24T13:59:37+03:00 Update Site source
+fb3d675 2026-11-23T13:50:06+03:00 Update Site source
+dd11443 2026-11-23T12:51:43+03:00 Update Site source
+6f19077 2026-11-23T12:40:54+03:00 Update Site source
+b99dccc 2026-11-23T12:31:10+03:00 Update Site source
+9bf3892 2026-11-22T21:59:43+03:00 Update Site source
+833452d 2026-11-21T14:23:01+03:00 Update Site source
+485bcb3 2026-11-21T14:16:33+03:00 Update Site source
+eced87a 2026-11-21T13:55:56+03:00 Update Site source
+9972f58 2026-11-21T03:17:57+03:00 Update Site source
+ea81f4f 2026-11-21T03:12:53+03:00 Update Site source
+ab05869 2026-11-21T02:48:07+03:00 Update Site source
+33618c7 2026-11-19T18:46:33+03:00 Update Site source
+aeed9bd 2026-11-19T18:43:54+03:00 Update Site source
+ef8009d 2026-11-19T18:28:39+03:00 Update Site source
+281959c 2026-11-19T18:24:01+03:00 Update Site source
+6caa555 2026-11-19T17:56:46+03:00 Update Site source
+914b087 2026-11-19T17:27:39+03:00 Update Site source
+2cb5fc5 2026-11-19T17:18:29+03:00 Update Site source
+c5a0d73 2026-11-16T18:07:06+03:00 Update Site source
+815b72b 2026-11-16T18:00:01+03:00 Update Site source
+1ae900e 2026-11-16T17:53:15+03:00 Update Site source
+1f1132c 2026-11-16T17:51:56+03:00 Update Site source
+bacffd8 2026-11-16T17:50:45+03:00 Update Site source
+45ec66b 2026-11-16T17:35:06+03:00 Update Site source
+55a7273 2026-11-16T17:30:31+03:00 Update Site source
+c746dab 2026-11-16T17:14:17+03:00 Update Site source
+89dc578 2026-11-15T15:51:24+03:00 Update Site source
+d22544e 2026-11-15T12:34:20+03:00 Update Site source
+35ecb66 2026-11-15T11:59:59+03:00 Update Site source
+101c244 2026-11-15T11:41:48+03:00 Update Site source
+670a080 2026-11-15T11:23:43+03:00 Update Site source
+8a1f946 2026-11-11T23:46:08+03:00 Update Site source
+3b18217 2026-11-11T23:11:40+03:00 Update Site source
+660f081 2026-11-11T22:46:09+03:00 Update Site source
+5323a60 2026-11-11T22:14:57+03:00 Update Site source
+096fe7d 2026-11-11T18:35:06+03:00 Update Site source
+618ff1f 2026-11-11T18:14:48+03:00 Update Site source
+54254ff 2026-11-11T17:55:34+03:00 Update Site source
+9f96434 2026-11-11T17:33:58+03:00 Update Site source
+31e79ae 2026-11-11T13:26:03+03:00 Update Site source
+7ed604c 2026-11-11T12:52:07+03:00 Update Site source
+4878e8a 2026-11-11T12:46:31+03:00 Update Site source
+3aab7af 2026-11-10T22:27:41+03:00 Update Site source
+d4979d9 2026-11-10T22:09:40+03:00 Update Site source
+e23ea56 2026-11-10T21:28:26+03:00 Update Site source
+4c36daf 2026-11-10T21:13:35+03:00 Update Site source
+4634c02 2026-11-10T21:11:39+03:00 Update Site source
+13e02de 2026-11-10T20:43:45+03:00 Update Site source
+4e859b9 2026-11-10T17:59:16+03:00 Update Site source
+66ab3b4 2026-11-10T17:50:19+03:00 Update Site source
+0180f06 2026-11-10T17:19:11+03:00 Update Site source
+755f142 2026-11-10T17:13:09+03:00 Update Site source

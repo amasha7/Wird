@@ -1,0 +1,11 @@
+const {test}=require('node:test');const assert=require('node:assert/strict');
+require('../dist/wird-assets/live-dictation.js');
+const committed=id=>({type:'input_audio_buffer.committed',item_id:id});
+const delta=(id,text)=>({type:'conversation.item.input_audio_transcription.delta',item_id:id,delta:text});
+const final=(id,text)=>({type:'conversation.item.input_audio_transcription.completed',item_id:id,transcript:text});
+test('partials are provisional; finals replace them and emit only once',()=>{const out=[],t=new WirdDictationTurns((...x)=>out.push(x));t.accept(committed('a'));t.accept(delta('a','قل'));t.accept(delta('a',' هو'));t.accept(final('a','قل هو الله أحد'));t.accept(final('a','duplicate'));assert.deepEqual(out,[['قل',false],['قل هو',false],['قل هو الله أحد',true]]);});
+test('out of order finals retain audio commit order',()=>{const out=[],t=new WirdDictationTurns((x,f)=>{if(f)out.push(x)});t.accept(committed('a'));t.accept(committed('b'));t.accept(final('b','الله الصمد'));assert.deepEqual(out,[]);t.accept(final('a','قل هو الله أحد'));assert.deepEqual(out,['قل هو الله أحد','الله الصمد']);});
+test('hint or skip ignores in flight audio and resumes after buffer clear',()=>{const out=[],t=new WirdDictationTurns((...x)=>out.push(x));t.accept(committed('old'));t.rebase();t.accept(final('old','قديم'));t.accept(committed('in-flight'));t.accept({type:'input_audio_buffer.cleared'});t.accept(final('in-flight','قديم'));t.accept(committed('new'));t.accept(delta('new','الصمد'));t.accept(final('new','الصمد'));assert.deepEqual(out,[['الصمد',false],['الصمد',true]]);});
+test('uncommitted or fabricated item cannot advance cursor',()=>{const out=[],t=new WirdDictationTurns((...x)=>out.push(x));t.accept(final('unknown','أحد'));assert.deepEqual(out,[]);});
+test('PCM downsampling gives 24k mono int16 with clipping',()=>{const result=WirdLivePCM(Float32Array.from([2,2,-2,-2,.5,.5,0,0]),48000);assert.deepEqual([...result],[32767,-32768,16384,0]);});
+test('missing server configuration fails before asking microphone permission',async()=>{const oldFetch=global.fetch;global.fetch=async()=>new Response('<html>static site</html>');try{await assert.rejects(new WirdLiveDictation().start(),/live-not-configured/)}finally{global.fetch=oldFetch}});

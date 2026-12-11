@@ -1,0 +1,10 @@
+
+# Download cache for reproducing the audited tajweed word map.
+research/tajweed/chapter-*.json
+
+# Local Quran Lab configuration (never commit client keys).
+.local-quranlab/
+dist/wird-assets/quranlab-config.js
+.agents/skills/quranlab-sdk/quranlab-sdk.checked
+
+dist/_dev-vectors.json

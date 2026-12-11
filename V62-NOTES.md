@@ -1,0 +1,10 @@
+# V62 — visibility correction and language-aware interface layout
+
+- Corrected V61's mistake: faint text is a display preference and never creates per-word hint assistance. Genuine first-letter hints and skips retain their existing scoring. Existing history is preserved: old records do not identify which hints came from the incorrect V61 preview conversion, so they cannot safely be rewritten.
+- A shared eye + full-text control replaces numeric-only 50% buttons in the reader, voice cards and experimental single-ayah screen. Labels change between show faint text / hide text, with pressed state and labels in all 12 interface languages. Opacity remains 50%; no recognition or tajweed-engine changes.
+- Removed the listening card from Home.
+- Added locally bundled compressed Montserrat for Latin-script interfaces and Noto Sans Arabic for Urdu; Chinese uses appropriate native CJK fonts. Arabic keeps Cairo. Quran font containers remain unchanged. OFL licenses included. Fonts load when their script is needed and use the existing runtime static cache.
+- Cards, headers, section tabs, form columns, labels and navigation now wrap naturally and size to content. Foreign Home shortcuts use wider rows on mobile. Home greeting no longer ellipsizes, and the simple dates wrap below it. Preview control reserves a clear half-row in the reader.
+- Added reviewed translations for 40 core Home, memorization and recitation phrases across all 11 non-Arabic languages, eliminating mixed-language phrases on those entry screens. This does not complete all advanced interface translations; existing review/Beta labels remain truthful.
+
+Validation: 221 tests passed including regressions proving faint visibility creates no hint entries and preserves a real hint. Browser checks: 12 Home locales × 3 text sizes; recitation hub, memorization hub and More menu in 12 locales at large size; visibility show/hide labels in 12 locales. No ambient microphone recording. See work/v62-qa outside the shipped app for evidence. V3/V4 recognition and calibrated judgment behavior are unchanged.

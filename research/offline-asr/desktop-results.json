@@ -1,0 +1,71 @@
+{
+  "date": "2026-11-24",
+  "model": "TheGreatQuran/QuranKarim-SpeechToText-onnxModel",
+  "revision": "76eab42481554dfe2fd837596802af243482a894",
+  "runtime": "sherpa-onnx 2.0.3",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "machine": "arm64",
+  "threads": 2,
+  "model_bytes": 86983112,
+  "load_seconds": 0.34,
+  "network_disabled_in_python": true,
+  "fixtures": "Public Alafasy recordings from everyayah.com; not user recordings",
+  "limitations": [
+    "Desktop CPU only, not iPhone/Android measurements",
+    "Five clean professional recitation clips; not an accuracy benchmark for ordinary users",
+    "Non-streaming CTC model: complete-clip decode time does not measure live partial latency",
+    "No tajwid or pronunciation scores are inferred from transcription"
+  ],
+  "results": [
+    {
+      "verse": "112001",
+      "audio_seconds": 2.917,
+      "decode_seconds": 0.074,
+      "real_time_factor": 0.026,
+      "expected": "قُلْ هُوَ اللَّهُ أَحَدٌ",
+      "recognized": "قُلْ هُوَ اللَّهُ أَحَدٌ",
+      "word_edit_distance": 0,
+      "reference_words": 4
+    },
+    {
+      "verse": "002001",
+      "audio_seconds": 7.605,
+      "decode_seconds": 0.15,
+      "real_time_factor": 0.02,
+      "expected": "الم",
+      "recognized": "الم",
+      "word_edit_distance": 0,
+      "reference_words": 1
+    },
+    {
+      "verse": "078001",
+      "audio_seconds": 6.371,
+      "decode_seconds": 0.123,
+      "real_time_factor": 0.019,
+      "expected": "عَمَّ يَتَسَاءَلُونَ",
+      "recognized": "عَمَّ يَتَسَاءَلُونَُونَ",
+      "word_edit_distance": 1,
+      "reference_words": 2
+    },
+    {
+      "verse": "009001",
+      "audio_seconds": 15.052,
+      "decode_seconds": 0.291,
+      "real_time_factor": 0.019,
+      "expected": "بَرَاءَةٌ مِّنَ اللَّهِ وَرَسُولِهِ إِلَى الَّذِينَ عَاهَدتُّم مِّنَ الْمُشْرِكِينَ",
+      "recognized": "بَرَاءَةٌ مِنَ اللَّهِ وَرَسُولِهِ إِلَى الَّذِينَ عَاهَدْتُمْ مِنَ الْمُشْرِكِينَ",
+      "word_edit_distance": 0,
+      "reference_words": 9
+    },
+    {
+      "verse": "036001",
+      "audio_seconds": 4.563,
+      "decode_seconds": 0.094,
+      "real_time_factor": 0.021,
+      "expected": "يس",
+      "recognized": "يس",
+      "word_edit_distance": 0,
+      "reference_words": 1
+    }
+  ]
+}

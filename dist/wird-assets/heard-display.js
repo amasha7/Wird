@@ -1,0 +1,7 @@
+/* Display acoustic evidence without pretending it is a full text transcription. */
+(function(root){'use strict';
+function simple(value){return String(value||'').replace(/[ٲٱ]/g,'ا').replace(/[ںڽ]/g,'ن').replace(/۾/g,'م').replace(/ۥ/g,'و').replace(/ۦ/g,'ي').replace(/[ڇؙۜ]/g,'').normalize('NFD').replace(/[\u0610-\u061a\u064b-\u065f\u0670\u06d6-\u06ed\u0640]/g,'').replace(/[^\u0621-\u063a\u0641-\u064a\s]/g,'').replace(/(.)\1{2,}/g,'$1').replace(/\s+/g,' ').trim()}
+function sound(value){return String(value||'').replace(/[ٲٱ]/g,'ا').replace(/[ںڽ]/g,'ن').replace(/۾/g,'م').replace(/ۥ/g,'و').replace(/ۦ/g,'ي').replace(/[ڇؙ۪ۜ\u0640\s]/g,'').replace(/(.)\1+/g,'$1')}
+function presentation(e){if(!e?.heard||e.omitted||e.sharedSpan||String(e.heard).length>Math.max(70,String(e.expected||'').length*5))return{value:'',label:'لم يتحدد نطق هذه الكلمة بوضوح.'};if(e.kind==='text')return{value:e.heard,label:'سمع المحرك: '+e.heard};const known=(root.WIRD_HEARD_WORDS||{})[sound(e.heard)];if(known)return{value:known,label:'سمع المحرك: '+known};const value=simple(e.heard),reference=simple(e.expected);if(!value||value.length>Math.max(20,reference.length*1.8)||value.split(' ').length>3)return{value:'',label:'لم يتحدد نطق هذه الكلمة بوضوح.'};return{value,label:'المسموع تقريبًا: '+value}}
+const api={simple,sound,presentation};if(typeof module==='object')module.exports=api;else root.WirdHeardDisplay=api;
+})(typeof window==='object'?window:globalThis);

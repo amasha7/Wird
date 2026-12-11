@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-02",
+  "release": 63,
+  "commit": "4898d1b71c50356ee348f696784e73adc2445894",
+  "source": "/Users/amasha/Documents/Codex/2026-11-10/x20/wird-mobile",
+  "site": "https://wird-quran-mobile.bladedpistachio8.chatgpt.site",
+  "project_id": "appgprj_6af323a65d888191841766157517218b",
+  "owner_verified": {
+    "name": "Mohamed Amasha",
+    "email": "art.doknah@gmail.com"
+  },
+  "excluded": [
+    "Git internals and credentials",
+    "local Quran Lab keys",
+    "generated Quran Lab config (replaced by placeholder)",
+    "local dev vectors",
+    "browser user data"
+  ],
+  "production_changed": false
+}

@@ -1,0 +1,7 @@
+/* Menus have one scrollable body; headings and navigation remain reachable. */
+(()=>{'use strict';const states=new WeakMap(),fixed='.dialog-heading,.sheet-title,.dialog-appearance,.lab-heading,.practice-dialog-head';let queued=false;const observer=new MutationObserver(schedule);
+function update(dialog){for(const nav of dialog.querySelectorAll('[data-task-navigation]'))nav.remove();let flow=states.get(dialog);if(!flow||flow.parentElement!==dialog){flow=document.createElement('div');flow.className='scroll-dialog-flow';states.set(dialog,flow);dialog.append(flow)}dialog.classList.add('scroll-dialog','paged-dialog');dialog.style.removeProperty('height');for(const e of dialog.querySelectorAll('[data-page-hide]'))e.removeAttribute('data-page-hide');for(const pager of dialog.querySelectorAll('.dialog-pager'))pager.remove();for(const node of [...dialog.children])if(node!==flow&&!node.matches(fixed))flow.append(node);}
+function refresh(){queued=false;observer.disconnect();try{document.querySelectorAll('dialog[open]').forEach(update)}finally{observe()}}
+function schedule(){if(!queued){queued=true;requestAnimationFrame(refresh)}}
+function observe(){observer.observe(document.body,{subtree:true,childList:true,attributes:true,attributeFilter:['open','hidden']})}observe();window.addEventListener('resize',schedule);document.addEventListener('wird:language-change',schedule);window.WirdDialogPages={refresh:schedule};schedule();
+})();

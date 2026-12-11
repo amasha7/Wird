@@ -1,0 +1,5 @@
+Quran-Lab Zipformer v3.1 INT8. Model SHA256: 31755836528da336a6192121cd7bc82cb41752dddb65566fd000b89c8686da6b
+Downloaded by account owner after accepting Quran-Lab NPL-1.3. Full accepted license included as LICENSE-NPL-1.3.txt.
+Source: https://huggingface.co/Quran-Lab/zipformer_p-arabic-v3
+Runtime: k2-fsa/sherpa-onnx v1.12.20, Apache-2.0. Generated English-model preloader removed; WebAssembly unchanged.
+Source: https://github.com/k2-fsa/sherpa-onnx/releases/tag/v1.12.20

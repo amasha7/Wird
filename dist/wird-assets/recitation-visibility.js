@@ -1,0 +1,8 @@
+/* Text visibility is a display preference, independent of hint/skip assistance. */
+(function(root){'use strict';
+const labels={ar:['إظهار النص بخفوت','إخفاء النص'],en:['Show faint text','Hide text'],fr:['Afficher le texte estompé','Masquer le texte'],tr:['Soluk metni göster','Metni gizle'],id:['Tampilkan teks samar','Sembunyikan teks'],ur:['مدھم متن دکھائیں','متن چھپائیں'],de:['Text dezent einblenden','Text ausblenden'],es:['Mostrar texto tenue','Ocultar texto'],it:['Mostra testo tenue','Nascondi testo'],pt:['Mostrar texto suave','Ocultar texto'],zh:['淡显经文','隐藏经文'],fil:['Ipakita ang malabong teksto','Itago ang teksto']};
+const eye='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg>';
+function label(shown,language='ar'){return (labels[language]||labels.en)[shown?1:0]}
+function render(button,shown){const language=root.WirdI18n?.language||'ar',value=label(shown,language),signature=language+':'+shown;button.classList.add('recitation-visibility-toggle');button.setAttribute('translate','no');button.setAttribute('aria-pressed',String(shown));button.setAttribute('aria-label',value);button.dataset.textPreview=String(shown);if(button.dataset.previewLabel!==signature){button.innerHTML=eye+'<span></span>';button.querySelector('span').textContent=value;button.dataset.previewLabel=signature}}
+const api={label,render,labels};if(typeof module==='object')module.exports=api;else{root.WirdVisibility=api;document.addEventListener('wird:language-change',()=>document.querySelectorAll('.recitation-visibility-toggle').forEach(b=>render(b,b.dataset.textPreview==='true')))}
+})(typeof window==='object'?window:globalThis);

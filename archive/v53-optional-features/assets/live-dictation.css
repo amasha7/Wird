@@ -1,0 +1,3 @@
+
+/* Pending dictation is provisional, not an error or a saved score. */
+#liveWords .dictation-pending{background:var(--surface-soft,#eee);color:var(--muted,#777);border:1px dashed currentColor}#liveDictationSetup[hidden]{display:none}#liveDictationSetup input{font-size:max(16px,1rem)}

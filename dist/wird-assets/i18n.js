@@ -1,0 +1,20 @@
+/* Local interface dictionaries. Quran glyphs, spoken text and scholarly texts are excluded. */
+(() => {
+ const supported=['ar','en','fr','tr','id','ur','de','es','it','pt','zh','fil'];let language='ar';try{const saved=localStorage.getItem('wird-language-v1');if(supported.includes(saved))language=saved}catch{}
+ const textState=new WeakMap(),attributeState=new WeakMap();let frame=0,observer;const protectedSelector='script,style,[translate="no"],#mushafContent,#testVerseWords,.tajweed-card-sample,.tajweed-example,.beta-verse,#tafsirVerse,#dailyVerse,#ayahActionText,#liveWords,#spokenText,.practice-quran,.lab-verse,.lab-answer,.lab-correct-text,.report-word,.verse-result-text,.recitation-quran-text,.report-issue>strong';
+ const normal=s=>s.replace(/\s+/g,' ').trim();const arabic=/[\u0621-\u064a]/;let dictionary={},terms=[],termPattern=null;
+ function configure(){dictionary=['de','es','it','pt','zh','fil'].includes(language)?{...window.WirdTranslations.en,...window.WirdTranslations[language]}:window.WirdTranslations?.[language]||{};terms=Object.keys(dictionary).filter(k=>k.length>0&&k.length<100).sort((a,b)=>b.length-a.length);const escaped=terms.map(k=>k.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'));termPattern=escaped.length?new RegExp('(?<![\\u0621-\\u064a])('+escaped.join('|')+')(?![\\u0621-\\u064a])','gu'):null}
+ function digits(text){return ['ar','ur'].includes(language)?text:text.replace(/[٠-٩]/g,d=>String('٠١٢٣٤٥٦٧٨٩'.indexOf(d))).replace(/٪/g,'%')}
+ function t(value){if(language==='ar')return value;const v=normal(value);if(/^ص [٠-٩0-9]/.test(v))return digits(value.replace(/^ص /,({en:'p. ',fr:'p. ',tr:'s. ',id:'hlm. ',ur:'ص ',de:'S. ',es:'p. ',it:'p. ',pt:'p. ',zh:'页 ',fil:'p. '})[language]));if(Object.hasOwn(dictionary,v))return digits(value.replace(v,dictionary[v]));let result=value;
+ // Match Arabic fragments only once: inserted translations are never translated again.
+ if(termPattern)result=result.replace(termPattern,key=>dictionary[key]||key);
+ return digits(result)}
+ function allowed(el){return el&&!el.closest(protectedSelector)}
+ function apply(){frame=0;observer?.disconnect();const walk=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);let node;while(node=walk.nextNode()){if(!allowed(node.parentElement))continue;let state=textState.get(node);if(!state||node.nodeValue!==state.output)state={original:node.nodeValue,output:node.nodeValue};if(arabic.test(state.original)||/[٠-٩]/.test(state.original)){state.output=t(state.original);if(node.nodeValue!==state.output)node.nodeValue=state.output;textState.set(node,state)}}
+ for(const el of document.querySelectorAll('[aria-label],[title],[placeholder],[alt]')){if(!allowed(el))continue;let state=attributeState.get(el)||{};for(const attr of ['aria-label','title','placeholder','alt']){if(!el.hasAttribute(attr))continue;const value=el.getAttribute(attr);let item=state[attr];if(!item||value!==item.output)item={original:value,output:value};item.output=t(item.original);if(value!==item.output)el.setAttribute(attr,item.output);state[attr]=item}attributeState.set(el,state)}
+ document.documentElement.lang=language;document.documentElement.dir=['ar','ur'].includes(language)?'rtl':'ltr';document.title=language==='ar'?'وِرد — المصحف والحفظ':language==='fr'?'Wird — Coran et mémorisation':language==='tr'?'Wird — Kur’an ve ezber':language==='id'?'Wird — Al-Qur’an dan hafalan':language==='ur'?'وِرد — قرآن اور حفظ':'Wird — Quran and memorization';
+ observer.observe(document.body,{subtree:true,childList:true,characterData:true,attributes:true,attributeFilter:['aria-label','title','placeholder','alt']});}
+ function schedule(){if(!frame)frame=requestAnimationFrame(apply)}
+ function setLanguage(next){if(!supported.includes(next))return;language=next;configure();try{localStorage.setItem('wird-language-v1',next)}catch{}apply();document.dispatchEvent(new CustomEvent('wird:language-change',{detail:{language:next}}));schedule()}
+ observer=new MutationObserver(schedule);configure();window.WirdI18n={get language(){return language},t,setLanguage,apply,supported};apply();document.dispatchEvent(new CustomEvent('wird:language-change',{detail:{language}}));
+})();

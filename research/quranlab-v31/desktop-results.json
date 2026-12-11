@@ -1,0 +1,216 @@
+{
+  "model": "Quran-Lab Zipformer v3.1 INT8",
+  "runtime": "sherpa-onnx",
+  "load_seconds": 0.601,
+  "network_disabled": true,
+  "reference_verses": 6236,
+  "limitations": [
+    "Desktop CPU, not iPhone or Android",
+    "Clean professional recordings only",
+    "Phoneme output is not a word transcript or a tajweed grade"
+  ],
+  "results": [
+    {
+      "verse": "2:1",
+      "audio_seconds": 7.605,
+      "decode_seconds": 0.162,
+      "real_time_factor": 0.021,
+      "recognized_phonemes": "ءَلِفلَااااااممممِۦۦۦۦۦۦم",
+      "reference_phonemes": "ءَلِف لَااااااممممِۦۦۦۦۦۦم",
+      "partials": [
+        {
+          "audio_seconds": 0.96,
+          "phonemes": "ءَلِ"
+        },
+        {
+          "audio_seconds": 1.44,
+          "phonemes": "ءَلِفلَ"
+        },
+        {
+          "audio_seconds": 3.84,
+          "phonemes": "ءَلِفلَاااااا"
+        },
+        {
+          "audio_seconds": 5.28,
+          "phonemes": "ءَلِفلَااااااممممِ"
+        }
+      ]
+    },
+    {
+      "verse": "9:1",
+      "audio_seconds": 15.052,
+      "decode_seconds": 0.31,
+      "real_time_factor": 0.021,
+      "recognized_phonemes": "بَرَااااءَتُممممِنَللَااهِوَرَسُۥۥلِهِۦۦۦۦءِلَللَذِۦۦنَعَااهَتتُممممِنَلمُشرِكِۦۦۦۦن",
+      "reference_phonemes": "بَرَااااءَتُممممِنَ للَااهِ وَرَسُۥۥلِهِۦۦۦۦ ءِلَ للَذِۦۦنَ عَااهَتتُممممِنَ لمُشرِكِۦۦۦۦن",
+      "partials": [
+        {
+          "audio_seconds": 1.44,
+          "phonemes": "بَرَ"
+        },
+        {
+          "audio_seconds": 3.36,
+          "phonemes": "بَرَااااءَ"
+        },
+        {
+          "audio_seconds": 3.84,
+          "phonemes": "بَرَااااءَتُ"
+        },
+        {
+          "audio_seconds": 4.8,
+          "phonemes": "بَرَااااءَتُممممِ"
+        },
+        {
+          "audio_seconds": 5.28,
+          "phonemes": "بَرَااااءَتُممممِنَ"
+        },
+        {
+          "audio_seconds": 5.76,
+          "phonemes": "بَرَااااءَتُممممِنَللَااهِ"
+        },
+        {
+          "audio_seconds": 6.24,
+          "phonemes": "بَرَااااءَتُممممِنَللَااهِوَرَ"
+        },
+        {
+          "audio_seconds": 6.72,
+          "phonemes": "بَرَااااءَتُممممِنَللَااهِوَرَسُۥۥلِ"
+        },
+        {
+          "audio_seconds": 7.2,
+          "phonemes": "بَرَااااءَتُممممِنَللَااهِوَرَسُۥۥلِهِ"
+        },
+        {
+          "audio_seconds": 8.64,
+          "phonemes": "بَرَااااءَتُممممِنَللَااهِوَرَسُۥۥلِهِۦۦۦۦءِ"
+        },
+        {
+          "audio_seconds": 9.12,
+          "phonemes": "بَرَااااءَتُممممِنَللَااهِوَرَسُۥۥلِهِۦۦۦۦءِلَللَ"
+        },
+        {
+          "audio_seconds": 9.6,
+          "phonemes": "بَرَااااءَتُممممِنَللَااهِوَرَسُۥۥلِهِۦۦۦۦءِلَللَذِۦۦ"
+        },
+        {
+          "audio_seconds": 10.08,
+          "phonemes": "بَرَااااءَتُممممِنَللَااهِوَرَسُۥۥلِهِۦۦۦۦءِلَللَذِۦۦنَعَ"
+        },
+        {
+          "audio_seconds": 10.56,
+          "phonemes": "بَرَااااءَتُممممِنَللَااهِوَرَسُۥۥلِهِۦۦۦۦءِلَللَذِۦۦنَعَااهَ"
+        },
+        {
+          "audio_seconds": 11.04,
+          "phonemes": "بَرَااااءَتُممممِنَللَااهِوَرَسُۥۥلِهِۦۦۦۦءِلَللَذِۦۦنَعَااهَتتُ"
+        },
+        {
+          "audio_seconds": 12.48,
+          "phonemes": "بَرَااااءَتُممممِنَللَااهِوَرَسُۥۥلِهِۦۦۦۦءِلَللَذِۦۦنَعَااهَتتُممممِنَ"
+        },
+        {
+          "audio_seconds": 12.96,
+          "phonemes": "بَرَااااءَتُممممِنَللَااهِوَرَسُۥۥلِهِۦۦۦۦءِلَللَذِۦۦنَعَااهَتتُممممِنَلمُش"
+        },
+        {
+          "audio_seconds": 13.44,
+          "phonemes": "بَرَااااءَتُممممِنَللَااهِوَرَسُۥۥلِهِۦۦۦۦءِلَللَذِۦۦنَعَااهَتتُممممِنَلمُشرِكِ"
+        },
+        {
+          "audio_seconds": 15.05,
+          "phonemes": "بَرَااااءَتُممممِنَللَااهِوَرَسُۥۥلِهِۦۦۦۦءِلَللَذِۦۦنَعَااهَتتُممممِنَلمُشرِكِۦۦۦۦن"
+        }
+      ]
+    },
+    {
+      "verse": "36:1",
+      "audio_seconds": 4.563,
+      "decode_seconds": 0.103,
+      "real_time_factor": 0.022,
+      "recognized_phonemes": "يَااسِۦۦۦۦۦۦن",
+      "reference_phonemes": "يَاا سِۦۦۦۦۦۦن",
+      "partials": [
+        {
+          "audio_seconds": 0.96,
+          "phonemes": "يَ"
+        },
+        {
+          "audio_seconds": 1.44,
+          "phonemes": "يَاا"
+        },
+        {
+          "audio_seconds": 1.92,
+          "phonemes": "يَااسِ"
+        },
+        {
+          "audio_seconds": 4.56,
+          "phonemes": "يَااسِۦۦۦۦۦۦن"
+        }
+      ]
+    },
+    {
+      "verse": "78:1",
+      "audio_seconds": 6.371,
+      "decode_seconds": 0.138,
+      "real_time_factor": 0.022,
+      "recognized_phonemes": "عَممممَيَتَسَااااءَلُۥۥۥۥن",
+      "reference_phonemes": "عَممممَ يَتَسَااااءَلُۥۥۥۥن",
+      "partials": [
+        {
+          "audio_seconds": 0.96,
+          "phonemes": "عَ"
+        },
+        {
+          "audio_seconds": 1.92,
+          "phonemes": "عَممممَ"
+        },
+        {
+          "audio_seconds": 2.4,
+          "phonemes": "عَممممَيَتَ"
+        },
+        {
+          "audio_seconds": 2.88,
+          "phonemes": "عَممممَيَتَسَ"
+        },
+        {
+          "audio_seconds": 4.32,
+          "phonemes": "عَممممَيَتَسَاااا"
+        },
+        {
+          "audio_seconds": 4.8,
+          "phonemes": "عَممممَيَتَسَااااءَلُ"
+        }
+      ]
+    },
+    {
+      "verse": "112:1",
+      "audio_seconds": 2.917,
+      "decode_seconds": 0.065,
+      "real_time_factor": 0.022,
+      "recognized_phonemes": "قُلهُوَللَااهُءَحَدڇ",
+      "reference_phonemes": "قُل هُوَ للَااهُ ءَحَدڇ",
+      "partials": [
+        {
+          "audio_seconds": 0.96,
+          "phonemes": "قُ"
+        },
+        {
+          "audio_seconds": 1.44,
+          "phonemes": "قُلهُوَ"
+        },
+        {
+          "audio_seconds": 1.92,
+          "phonemes": "قُلهُوَللَ"
+        },
+        {
+          "audio_seconds": 2.4,
+          "phonemes": "قُلهُوَللَااهُ"
+        },
+        {
+          "audio_seconds": 2.88,
+          "phonemes": "قُلهُوَللَااهُءَحَدڇ"
+        }
+      ]
+    }
+  ]
+}

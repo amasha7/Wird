@@ -1,0 +1,2 @@
+/* Keep the new phonetic recognizer isolated while testing on real phones. */
+(()=>{const card=document.querySelector('.recite-start-card');if(!card)return;const link=document.createElement('a');link.href='quranlab/';link.className='button outline full';link.textContent='جرّب المحرك القرآني الجديد · على الجهاز';link.style.cssText='display:flex;justify-content:center;align-items:center;text-decoration:none;margin-top:12px;font-size:1rem;min-height:44px';card.append(link);})();

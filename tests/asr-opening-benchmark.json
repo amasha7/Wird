@@ -1,0 +1,288 @@
+{
+  "date": "2026-11-15",
+  "runtime": "Transformers.js 3.8.1, WebAssembly single thread on development Mac; not measured on iPhone",
+  "source": "https://everyayah.com/data/",
+  "no_expected_text_prompt": true,
+  "results": [
+    {
+      "model": "Sharjeelbaig/whisper-tiny-ar-quran-onnx",
+      "reader": "Husary_128kbps",
+      "id": "002001",
+      "expected": "الم",
+      "seconds": 9.900375,
+      "text": "الم",
+      "secondsToDecode": 0.982660667
+    },
+    {
+      "model": "Sharjeelbaig/whisper-tiny-ar-quran-onnx",
+      "reader": "Husary_128kbps",
+      "id": "019001",
+      "expected": "كهيعص",
+      "seconds": 13.4008125,
+      "text": "كهيعص",
+      "secondsToDecode": 0.9352680830000002
+    },
+    {
+      "model": "Sharjeelbaig/whisper-tiny-ar-quran-onnx",
+      "reader": "Husary_128kbps",
+      "id": "042002",
+      "expected": "عسق",
+      "seconds": 13.1656875,
+      "text": "عسق",
+      "secondsToDecode": 0.9307122079999999
+    },
+    {
+      "model": "Sharjeelbaig/whisper-tiny-ar-quran-onnx",
+      "reader": "Husary_128kbps",
+      "id": "036001",
+      "expected": "يس",
+      "seconds": 5.1721875,
+      "text": "يس",
+      "secondsToDecode": 0.9226391249999997
+    },
+    {
+      "model": "Sharjeelbaig/whisper-tiny-ar-quran-onnx",
+      "reader": "Husary_128kbps",
+      "id": "068001",
+      "expected": "ن والقلم وما يسطرون",
+      "seconds": 13.1656875,
+      "text": "ن وَالْقَلَمِ وَمَا يَسْطُرُونَ",
+      "secondsToDecode": 1.0953944579999997
+    },
+    {
+      "model": "Sharjeelbaig/whisper-tiny-ar-quran-onnx",
+      "reader": "Alafasy_128kbps",
+      "id": "002001",
+      "expected": "الم",
+      "seconds": 7.604625,
+      "text": "الم",
+      "secondsToDecode": 0.9354917079999996
+    },
+    {
+      "model": "Sharjeelbaig/whisper-tiny-ar-quran-onnx",
+      "reader": "Alafasy_128kbps",
+      "id": "019001",
+      "expected": "كهيعص",
+      "seconds": 13.69875,
+      "text": "كهيعص",
+      "secondsToDecode": 0.9398401250000006
+    },
+    {
+      "model": "Sharjeelbaig/whisper-tiny-ar-quran-onnx",
+      "reader": "Alafasy_128kbps",
+      "id": "042002",
+      "expected": "عسق",
+      "seconds": 15.1110625,
+      "text": "عسق",
+      "secondsToDecode": 0.938369083999999
+    },
+    {
+      "model": "Sharjeelbaig/whisper-tiny-ar-quran-onnx",
+      "reader": "Alafasy_128kbps",
+      "id": "036001",
+      "expected": "يس",
+      "seconds": 4.5634375,
+      "text": "يس",
+      "secondsToDecode": 0.9247996250000015
+    },
+    {
+      "model": "Sharjeelbaig/whisper-tiny-ar-quran-onnx",
+      "reader": "Alafasy_128kbps",
+      "id": "068001",
+      "expected": "ن والقلم وما يسطرون",
+      "seconds": 9.42675,
+      "text": "ن وَالْقَلَمِ وَمَا يَسْطُرُونَ",
+      "secondsToDecode": 1.1411231670000015
+    },
+    {
+      "model": "Sharjeelbaig/whisper-tiny-ar-quran-onnx",
+      "reader": "Husary_128kbps",
+      "id": "002001",
+      "expected": "الم",
+      "seconds": 9.900375,
+      "case": "first-4-seconds",
+      "text": "الر تُعْرِقُونَ",
+      "secondsToDecode": 1.0405955830000002
+    },
+    {
+      "model": "Sharjeelbaig/whisper-tiny-ar-quran-onnx",
+      "reader": "Husary_128kbps",
+      "id": "019001",
+      "expected": "كهيعص",
+      "seconds": 13.4008125,
+      "case": "first-4-seconds",
+      "text": "كهيعص",
+      "secondsToDecode": 0.9655347500000007
+    },
+    {
+      "model": "Sharjeelbaig/whisper-tiny-ar-quran-onnx",
+      "reader": "Husary_128kbps",
+      "id": "042002",
+      "expected": "عسق",
+      "seconds": 13.1656875,
+      "case": "first-4-seconds",
+      "text": "ع",
+      "secondsToDecode": 0.9306123329999991
+    },
+    {
+      "model": "Sharjeelbaig/whisper-tiny-ar-quran-onnx",
+      "reader": "Husary_128kbps",
+      "id": "036001",
+      "expected": "يس",
+      "seconds": 5.1721875,
+      "case": "first-4-seconds",
+      "text": "يس",
+      "secondsToDecode": 0.9363664580000004
+    },
+    {
+      "model": "Sharjeelbaig/whisper-tiny-ar-quran-onnx",
+      "reader": "Husary_128kbps",
+      "id": "068001",
+      "expected": "ن والقلم وما يسطرون",
+      "seconds": 13.1656875,
+      "case": "first-4-seconds",
+      "text": "نون",
+      "secondsToDecode": 0.9354773330000007
+    },
+    {
+      "model": "Mustanad/whisper-base-ar-quran-onnx",
+      "reader": "Husary_128kbps",
+      "id": "002001",
+      "expected": "الم",
+      "seconds": 9.900375,
+      "text": "الم",
+      "secondsToDecode": 2.105067250000002
+    },
+    {
+      "model": "Mustanad/whisper-base-ar-quran-onnx",
+      "reader": "Husary_128kbps",
+      "id": "019001",
+      "expected": "كهيعص",
+      "seconds": 13.4008125,
+      "text": "كهيعص",
+      "secondsToDecode": 1.988307958999998
+    },
+    {
+      "model": "Mustanad/whisper-base-ar-quran-onnx",
+      "reader": "Husary_128kbps",
+      "id": "042002",
+      "expected": "عسق",
+      "seconds": 13.1656875,
+      "text": "عسق",
+      "secondsToDecode": 1.8954786659999991
+    },
+    {
+      "model": "Mustanad/whisper-base-ar-quran-onnx",
+      "reader": "Husary_128kbps",
+      "id": "036001",
+      "expected": "يس",
+      "seconds": 5.1721875,
+      "text": "يس",
+      "secondsToDecode": 1.8755902080000015
+    },
+    {
+      "model": "Mustanad/whisper-base-ar-quran-onnx",
+      "reader": "Husary_128kbps",
+      "id": "068001",
+      "expected": "ن والقلم وما يسطرون",
+      "seconds": 13.1656875,
+      "text": "ن وَالْقَلَمِ وَمَا يَسْطُرُونَ",
+      "secondsToDecode": 2.0837804170000016
+    },
+    {
+      "model": "Mustanad/whisper-base-ar-quran-onnx",
+      "reader": "Alafasy_128kbps",
+      "id": "002001",
+      "expected": "الم",
+      "seconds": 7.604625,
+      "text": "الم",
+      "secondsToDecode": 2.0346555420000003
+    },
+    {
+      "model": "Mustanad/whisper-base-ar-quran-onnx",
+      "reader": "Alafasy_128kbps",
+      "id": "019001",
+      "expected": "كهيعص",
+      "seconds": 13.69875,
+      "text": "كهيعص",
+      "secondsToDecode": 2.0330585830000016
+    },
+    {
+      "model": "Mustanad/whisper-base-ar-quran-onnx",
+      "reader": "Alafasy_128kbps",
+      "id": "042002",
+      "expected": "عسق",
+      "seconds": 15.1110625,
+      "text": "عسق",
+      "secondsToDecode": 1.8943782920000012
+    },
+    {
+      "model": "Mustanad/whisper-base-ar-quran-onnx",
+      "reader": "Alafasy_128kbps",
+      "id": "036001",
+      "expected": "يس",
+      "seconds": 4.5634375,
+      "text": "يس",
+      "secondsToDecode": 1.8808739170000008
+    },
+    {
+      "model": "Mustanad/whisper-base-ar-quran-onnx",
+      "reader": "Alafasy_128kbps",
+      "id": "068001",
+      "expected": "ن والقلم وما يسطرون",
+      "seconds": 9.42675,
+      "text": "ن وَالْقَلَمِ وَمَا يَسْطُرُونَ",
+      "secondsToDecode": 2.083621124999998
+    },
+    {
+      "model": "Mustanad/whisper-base-ar-quran-onnx",
+      "reader": "Husary_128kbps",
+      "id": "002001",
+      "expected": "الم",
+      "seconds": 9.900375,
+      "case": "first-4-seconds",
+      "text": "الم",
+      "secondsToDecode": 1.8720956250000018
+    },
+    {
+      "model": "Mustanad/whisper-base-ar-quran-onnx",
+      "reader": "Husary_128kbps",
+      "id": "019001",
+      "expected": "كهيعص",
+      "seconds": 13.4008125,
+      "case": "first-4-seconds",
+      "text": "كهيعص",
+      "secondsToDecode": 1.8925697499999952
+    },
+    {
+      "model": "Mustanad/whisper-base-ar-quran-onnx",
+      "reader": "Husary_128kbps",
+      "id": "042002",
+      "expected": "عسق",
+      "seconds": 13.1656875,
+      "case": "first-4-seconds",
+      "text": "عس",
+      "secondsToDecode": 1.8842382500000021
+    },
+    {
+      "model": "Mustanad/whisper-base-ar-quran-onnx",
+      "reader": "Husary_128kbps",
+      "id": "036001",
+      "expected": "يس",
+      "seconds": 5.1721875,
+      "case": "first-4-seconds",
+      "text": "يس",
+      "secondsToDecode": 1.8774827500000029
+    },
+    {
+      "model": "Mustanad/whisper-base-ar-quran-onnx",
+      "reader": "Husary_128kbps",
+      "id": "068001",
+      "expected": "ن والقلم وما يسطرون",
+      "seconds": 13.1656875,
+      "case": "first-4-seconds",
+      "text": "ن",
+      "secondsToDecode": 1.8670978340000002
+    }
+  ]
+}

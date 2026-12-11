@@ -1,0 +1,1 @@
+(function(root){function direction({dx,dy,elapsed=0,zoom=1}){if(zoom>1||elapsed>1200||Math.abs(dx)<50||Math.abs(dx)<=Math.abs(dy)*1.4)return 0;return dx>0?1:-1}root.WirdSwipe={direction};})(typeof window!=='undefined'?window:globalThis);

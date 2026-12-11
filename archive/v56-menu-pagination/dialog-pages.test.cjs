@@ -1,0 +1,3 @@
+const test=require('node:test'),assert=require('node:assert/strict'),{pack}=require('../dist/wird-assets/dialog-pages.js');
+test('short menu pagination preserves every control exactly once and within the page budget',()=>{const heights=[28,44,65,45,44,70,35,48],pages=pack(heights,150);assert.deepEqual(pages.flat(),heights.map((_,i)=>i));for(const page of pages)assert.ok(page.reduce((s,i)=>s+heights[i],0)<=150);});
+test('an indivisible large control is retained rather than silently clipped or discarded',()=>{assert.deepEqual(pack([20,200,30],100),[[0],[1],[2]]);assert.deepEqual(pack([],100),[]);});

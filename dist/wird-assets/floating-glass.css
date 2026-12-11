@@ -1,0 +1,115 @@
+/* Frosted floating surfaces: translucent backgrounds, fully opaque readable text. */
+:root{--frost-base:color-mix(in srgb,var(--card) 42%,transparent);--frost-tint:color-mix(in srgb,var(--accent) 7%,transparent);--frost-edge:color-mix(in srgb,var(--accent) 17%,color-mix(in srgb,white 52%,transparent));--frost-highlight:#ffffff85;--frost-shadow:0 10px 36px color-mix(in srgb,var(--accent) 12%,#00000008)}
+:root.dark{--frost-base:color-mix(in srgb,var(--card) 50%,transparent);--frost-tint:color-mix(in srgb,var(--accent) 9%,transparent);--frost-edge:color-mix(in srgb,var(--accent) 22%,#ffffff22);--frost-highlight:#ffffff20;--frost-shadow:0 12px 38px #0005}
+:root dialog,:root #tafsirDialog[open],:root .reader-primary #readerDock,:root #floatingMotionPanel,:root #quickReadingPanel,:root .floating-motion-handle,:root .app:not(.reader-primary) .app-bottom-nav{
+ --ui-tint:color-mix(in srgb,var(--accent) 6%,color-mix(in srgb,var(--card) 39%,transparent));
+ background:radial-gradient(ellipse at 0 0,color-mix(in srgb,white 22%,transparent),transparent 52%),linear-gradient(135deg,var(--frost-tint),transparent 78%),var(--frost-base)!important;
+ border:1px solid var(--frost-edge)!important;
+ box-shadow:inset 0 1px 1px var(--frost-highlight),inset 0 -1px 1px #ffffff12,var(--frost-shadow)!important;
+ backdrop-filter:blur(7px) saturate(145%)!important;-webkit-backdrop-filter:blur(7px) saturate(145%)!important;
+ color:var(--ink)!important;background-clip:padding-box;
+}
+:root.dark dialog,:root.dark #tafsirDialog[open],:root.dark .reader-primary #readerDock,:root.dark #floatingMotionPanel,:root.dark #quickReadingPanel,:root.dark .floating-motion-handle,:root.dark .app:not(.reader-primary) .app-bottom-nav{
+ background:radial-gradient(ellipse at 0 0,#ffffff0a,transparent 52%),linear-gradient(135deg,var(--frost-tint),transparent 78%),var(--frost-base)!important;
+}
+:root dialog::backdrop{background:#10101630!important;backdrop-filter:blur(2px)!important;-webkit-backdrop-filter:blur(2px)!important}:root.dark dialog::backdrop{background:#0004!important}
+:root #tafsirDialog .tafsir-verse{background:color-mix(in srgb,var(--accent) 10%,color-mix(in srgb,var(--card) 24%,transparent))!important;border-color:var(--frost-edge)!important}:root #tafsirDialog .tafsir-text{color:var(--ink)!important;text-shadow:0 1px 1px color-mix(in srgb,var(--card) 55%,transparent)}
+:root #readerToolsDialog .reader-mode-grid button:not(.selected),:root #readerToolsDialog .reader-kids-mode:not(.selected),:root #readerToolsDialog .reader-display-entry,:root .recite-start-card{background:var(--ui-tint)!important;border-color:var(--frost-edge)!important}
+:root #readerToolsDialog .reader-mode-grid button.selected{background:color-mix(in srgb,var(--accent) 14%,color-mix(in srgb,var(--card) 40%,transparent))!important}
+:root #readerDock .practice-prefs label{background:var(--ui-tint);border-color:var(--frost-edge)}:root .appearance-controls button{background:var(--ui-tint)!important}
+:root .app-bottom-nav .central-recitation>i{background:color-mix(in srgb,var(--accent) 15%,color-mix(in srgb,var(--card) 62%,transparent))!important;border-color:var(--frost-edge)!important;backdrop-filter:blur(7px);-webkit-backdrop-filter:blur(7px)}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){:root dialog,:root #tafsirDialog[open],:root .reader-primary #readerDock,:root #floatingMotionPanel,:root #quickReadingPanel{background:color-mix(in srgb,var(--card) 93%,var(--accent))!important}}
+/* Local sunrise/sunset drives the whole prayer card's illumination. */
+:root #view-home .prayer-card[data-sky]{position:relative;isolation:isolate;overflow:hidden;background:radial-gradient(ellipse at var(--sky-glow-x,70%) 0,#fff9dbb0,transparent 70%),linear-gradient(135deg,color-mix(in srgb,var(--accent) 10%,#e6f2fb),#f7fbff)!important;color:var(--prayer-ink)!important;border-color:color-mix(in srgb,var(--accent) 17%,#ffffff55)!important;box-shadow:inset 0 1px 1px #ffffff66,0 4px 18px color-mix(in srgb,var(--accent) 8%,transparent)!important;transition:color 1.2s ease}
+#view-home .prayer-card[data-sky]::before,#view-home .prayer-card[data-sky]::after{content:'';position:absolute;inset:0;pointer-events:none;transition:opacity 1.2s linear}
+#view-home .prayer-card[data-sky]::before{z-index:-2;background:radial-gradient(ellipse at var(--sky-glow-x,70%) 0,color-mix(in srgb,var(--accent) 35%,#8b9bbb55),transparent 62%),linear-gradient(145deg,#11182e,color-mix(in srgb,var(--accent) 20%,#192037));opacity:var(--sky-darkness,0)}
+#view-home .prayer-card[data-sky]::after{z-index:-1;background:radial-gradient(ellipse at var(--sky-glow-x,85%) 0,#fff0aecc,transparent 72%),linear-gradient(145deg,#e7a46b99,#c6797277 58%,color-mix(in srgb,var(--accent) 50%,#74618b44));opacity:var(--sky-warmth,0)}
+#view-home .prayer-card[data-sky] :is(#prayerCityButton,#prayerSummary,#nextPrayerName,#nextPrayerCountdown,.prayer-time small,.prayer-time strong){color:var(--prayer-ink)!important}#view-home .prayer-card[data-sky] .prayer-time.next{background:color-mix(in srgb,var(--prayer-ink) 12%,transparent)!important;box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--prayer-ink) 12%,transparent)}#view-home .prayer-card[data-sky] #prayerSky{color:color-mix(in srgb,var(--prayer-ink) 60%,#f6cf71)!important}#view-home .prayer-card[data-sky] .sky-arc{stroke:color-mix(in srgb,var(--prayer-ink) 25%,transparent)!important}#view-home .prayer-card[data-sky] .sky-horizon{stroke:color-mix(in srgb,var(--prayer-ink) 14%,transparent)!important}@media(prefers-reduced-motion:reduce){#view-home .prayer-card[data-sky],#view-home .prayer-card[data-sky]::before,#view-home .prayer-card[data-sky]::after{transition:none}}
+
+/* Docks overlay the Quran instead of reserving a footer-sized blank area. */
+.reader-primary.dock-enabled #paper{margin-bottom:0!important}
+.reader-primary #readerDock{position:absolute!important;bottom:max(9px,env(safe-area-inset-bottom))!important;transition:opacity .3s ease;opacity:1}
+.reader-primary #readerDock[data-idle=true]{opacity:.68}
+.floating-motion[data-awake=false]{opacity:.65!important}
+.floating-motion[data-awake=true],.floating-motion:focus-within{opacity:1!important}
+.reader-primary #mushafContent,.reader-primary #singleImageViewport{scroll-padding-bottom:var(--session-dock-space,140px)}
+/* Keep the last verse reachable beneath an overlay without shrinking the viewport. */
+.reader-primary.dock-enabled #mushafContent:after,.reader-primary.dock-enabled #singleImageViewport:after{content:'';display:block;flex:0 0 var(--session-dock-space,140px);height:var(--session-dock-space,140px)}
+#readerToolsDialog [data-reader-mode=read],#toolsDialog [data-mode=read]{display:none!important}
+#readerToolsDialog .reader-mode-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+@media(orientation:landscape) and (max-height:600px){.reader-primary #readerDock{max-width:650px!important;inset-inline:16px!important;padding:5px 10px!important;border-radius:20px!important}.reader-primary #readerDock .dock-action{min-height:38px!important;padding:3px 1px}.reader-primary #readerDock .dock-primary{min-height:40px!important}.reader-primary #readerDock .dock-action span{font-size:calc(8px * var(--ui-scale))}#readerToolsDialog .reader-mode-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important}}
+@media(prefers-reduced-motion:reduce){.reader-primary #readerDock{transition:none}}
+
+#ayahBookmark{display:flex;align-items:center;gap:7px;margin-block:8px;color:var(--muted);border:1px solid var(--line);background:transparent}#ayahBookmark svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.7}#ayahBookmark[aria-pressed=true]{color:var(--accent-deep);border-color:var(--accent);background:var(--accent-soft)}#ayahBookmark[aria-pressed=true] svg{fill:var(--accent);stroke:var(--accent)}
+
+[data-ayah-action=read]{display:none!important}
+
+@media(hover:hover){.reader-primary #readerDock:hover,.floating-motion[data-awake=false]:hover{opacity:1!important}}
+.reader-primary #readerDock:active{opacity:1!important}
+
+html[dir=rtl] #dockAudioActions :is(#dockBack,#dockPreviousAyah,#dockNextAyah,#dockForward) svg{transform:scaleX(-1)}
+
+#ayahActionsDialog .dialog-appearance{display:flex;align-items:center;justify-content:space-between;direction:ltr}#ayahActionsDialog #ayahBookmark{margin:0;padding:8px;min-width:38px;width:38px;height:38px;min-height:38px;display:grid;place-items:center;border-radius:12px;flex:0 0 38px}#ayahBookmark span{display:none}
+/* Compact verse action sheet; four generous touch targets in one row. */
+:root #ayahActionsDialog{width:min(92vw,390px)!important;max-height:80dvh!important;padding:14px!important;border-radius:23px!important}
+#ayahActionsDialog .dialog-appearance{padding-bottom:8px!important;margin:0 0 10px!important;min-height:38px}
+#ayahActionsDialog .dialog-heading{margin:0 0 10px!important;padding:0 0 8px!important;align-items:center}
+#ayahActionsDialog .dialog-heading h2{font-size:calc(16px * var(--ui-scale))!important;line-height:1.5;margin:0}
+#ayahActionsDialog .close-dialog{width:32px!important;height:32px!important;min-width:32px!important;min-height:32px!important;padding:7px!important}
+#ayahActionsDialog #ayahActionText{font-size:calc(19px * var(--ui-scale))!important;line-height:1.85!important;padding:8px 11px!important;margin:0 0 12px!important;border-radius:13px!important;max-height:22dvh;overflow:auto}
+#ayahActionsDialog .ayah-action-grid{grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:7px!important}
+#ayahActionsDialog .ayah-action-grid button{min-height:58px!important;padding:8px 2px!important;gap:5px!important;border-radius:13px!important;font-size:calc(11px * var(--ui-scale))!important}
+#ayahActionsDialog .ayah-action-grid :is(i,svg){width:20px!important;height:20px!important}
+#ayahActionsDialog>small{font-size:calc(9px * var(--ui-scale))!important;line-height:1.6!important;margin-top:10px!important;color:var(--muted)}
+
+/* Additional quiet palettes, with matching dark-mode tones and Mushaf ornament hues. */
+:root[data-palette=olive]{--accent:#727b4c;--accent-soft:#edf0e2;--accent-deep:#434e26;--mushaf-hue-light:-45deg;--mushaf-hue-dark:135deg}:root.dark[data-palette=olive]{--accent:#b8c68b;--accent-soft:color-mix(in srgb,var(--accent) 25%,#171717);--accent-deep:color-mix(in srgb,var(--accent) 50%,white)}
+:root[data-palette=nightblue]{--accent:#485c78;--accent-soft:#e7edf5;--accent-deep:#2c405e;--mushaf-hue-light:100deg;--mushaf-hue-dark:-80deg}:root.dark[data-palette=nightblue]{--accent:#a2bad9;--accent-soft:color-mix(in srgb,var(--accent) 25%,#171717);--accent-deep:color-mix(in srgb,var(--accent) 50%,white)}
+:root[data-palette=rose]{--accent:#976d80;--accent-soft:#f3e9ee;--accent-deep:#694456;--mushaf-hue-light:-125deg;--mushaf-hue-dark:55deg}:root.dark[data-palette=rose]{--accent:#d7a9c0;--accent-soft:color-mix(in srgb,var(--accent) 25%,#171717);--accent-deep:color-mix(in srgb,var(--accent) 50%,white)}
+:root[data-palette=copper]{--accent:#996a50;--accent-soft:#f4e9e0;--accent-deep:#69432e;--mushaf-hue-light:-78deg;--mushaf-hue-dark:102deg}:root.dark[data-palette=copper]{--accent:#d9b194;--accent-soft:color-mix(in srgb,var(--accent) 25%,#171717);--accent-deep:color-mix(in srgb,var(--accent) 50%,white)}
+:root .welcome-palettes{flex-wrap:wrap;justify-content:center;gap:8px}:root #paletteDialog .palette-options{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}:root #paletteDialog .palette-options button{min-width:0;padding:10px 5px;font-size:calc(11px * var(--ui-scale));border-radius:13px}
+
+.language-options small{font:10px/1.4 system-ui;color:var(--muted);margin-inline:auto 6px}html[lang=zh] body{font-family:system-ui,"PingFang SC","Microsoft YaHei",sans-serif}
+/* Reflection and meaning share a compact, nonmodal glass study widget. */
+#ayahActionsDialog .ayah-action-grid{grid-template-columns:repeat(5,minmax(0,1fr))!important;gap:5px!important}
+#ayahActionsDialog .tadabbur-action{color:var(--accent-deep)!important}
+.study-mode-tabs{display:flex;gap:5px;margin:5px 0 8px;background:color-mix(in srgb,var(--accent) 7%,transparent);border:1px solid var(--frost-edge);border-radius:12px;padding:3px}
+.study-mode-tabs button{flex:1;border:0;background:transparent;color:var(--muted);font:inherit;font-size:.9rem;min-height:36px;border-radius:9px}
+.study-mode-tabs button[aria-pressed=true]{background:color-mix(in srgb,var(--accent) 16%,var(--frost-base));color:var(--accent-deep)}
+#tafsirDialog[data-study-mode=reflection]{max-height:62dvh!important}
+#tadabburContent{border-top:1px solid var(--frost-edge);margin-top:14px;padding-top:12px;color:var(--ink)}
+#tadabburContent[hidden]{display:none!important}
+#tadabburContent h3{font-size:1rem;margin:0 0 6px;color:var(--accent-deep)}
+#tadabburContent p,#tadabburContent li{font-size:1rem;line-height:1.85}#tadabburContent ul{padding-inline-start:22px;margin:8px 0 12px;display:grid;gap:6px}
+.reflection-intro{color:var(--muted);margin:0}.reflection-note{border:1px solid var(--frost-edge);padding:10px;border-radius:13px}.reflection-note summary{font-size:.9rem;color:var(--accent-deep);cursor:pointer}.reflection-note label{display:block;margin-top:10px;font-size:.9rem}.reflection-note textarea{width:100%;box-sizing:border-box;margin:7px 0;padding:10px;border:1px solid var(--frost-edge);border-radius:10px;background:var(--frost-base);color:var(--ink);font:inherit;font-size:16px;line-height:1.7;resize:vertical}.reflection-note small{display:block;color:var(--muted);font-size:.8rem;line-height:1.6}#tadabburSaveStatus:empty{display:none}
+@media(orientation:landscape) and (max-height:600px){#tafsirDialog[data-study-mode=reflection]{max-height:82dvh!important}.study-mode-tabs{margin-block:3px}.study-mode-tabs button{min-height:30px}}
+/* Active reader: interactive Quran only. Original printed reader is archived. */
+[data-reading-layout=image],[data-reading-layout=book],#pageAnimation,#sizeNotApplicable{display:none!important}
+#displayDialog label:has(#pageAnimation){display:none!important}
+#interactivePageMeta{display:flex;align-items:center;justify-content:space-between;gap:8px;flex:0 0 auto;padding:6px 17px;border-bottom:1px solid color-mix(in srgb,var(--accent) 11%,transparent);color:var(--muted);font-size:calc(12px * var(--ui-scale));line-height:1.5;background:var(--paper)}
+.reader-primary #paper #mushafContent{padding-inline:23px!important}
+#mushafLayout{position:relative}.hizb-margin-mark{position:absolute;inset-inline-start:-21px;width:19px;display:grid;justify-items:center;color:var(--accent-deep);font-family:serif;line-height:1;pointer-events:none;z-index:1}.hizb-margin-mark>span{font-size:22px}.hizb-margin-mark small{font:10px/1 system-ui;margin-top:1px;color:var(--accent-deep)}
+#paper #mushafContent .surah-heading{height:auto!important;min-height:32px!important;margin:9px 0!important}
+#paper #mushafContent .surah-heading .line-inner{display:flex!important;align-items:center;justify-content:center;gap:12px;width:100%;padding:3px 10px!important;box-sizing:border-box;transform:none!important;background:linear-gradient(90deg,transparent,color-mix(in srgb,var(--accent) 9%,transparent),transparent)!important;border:0!important;border-radius:12px;line-height:1.5!important}
+#paper #mushafContent .surah-heading .line-inner:before,#paper #mushafContent .surah-heading .line-inner:after{content:'';height:1px;max-width:85px;flex:1;background:linear-gradient(90deg,transparent,var(--accent),transparent);opacity:.55}
+#paper #mushafContent .type-surah_header{font-family:'Amiri',serif!important;font-size:calc(20px * var(--ui-scale))!important;line-height:1.65!important;color:var(--accent-deep)!important;white-space:nowrap}
+#paper .unicode-fallback .mushaf-word{font-family:'Amiri',serif!important;line-height:1.9!important}#paper .unicode-fallback .line-inner{white-space:normal!important;transform:none!important}
+@media(orientation:landscape) and (max-height:600px){#interactivePageMeta{padding-block:3px;font-size:calc(11px * var(--ui-scale))}#paper #mushafContent .surah-heading{margin-block:5px!important}}
+
+.reflection-meaning{margin-top:8px}.reflection-meaning summary{color:var(--accent-deep);font-size:.9rem;padding:8px 0;cursor:pointer}#tafsirDialog[data-study-mode=meaning] .reflection-meaning>summary{display:none}#tafsirDialog[data-study-mode=reflection] .reflection-meaning{border:1px solid var(--frost-edge);border-radius:12px;padding:0 10px}
+/* Four solar scenes; there is no trajectory line or clock dial. */
+:root #view-home .prayer-card[data-sky]{--scene-bg:linear-gradient(140deg,#e3f0fa,#f9f5d9);--prayer-ink:#24374b;background:var(--scene-bg)!important;transition:background 1s ease,color .5s ease;isolation:isolate}
+:root #view-home .prayer-card[data-sky=sunrise]{--scene-bg:radial-gradient(ellipse at 24% 80%,#ffe7ab,transparent 65%),linear-gradient(135deg,#b8d5e2,#efc6a7);--prayer-ink:#334154}
+:root #view-home .prayer-card[data-sky=morning]{--scene-bg:radial-gradient(ellipse at 50% 0,#fffce6bb,transparent 70%),linear-gradient(135deg,#c7e6f5,#edf7fb);--prayer-ink:#24374b}
+:root #view-home .prayer-card[data-sky=sunset]{--scene-bg:radial-gradient(ellipse at 80% 70%,#f5c27388,transparent 70%),linear-gradient(140deg,#714b74,#cf877b);--prayer-ink:#fff9f4}
+:root #view-home .prayer-card[data-sky=night]{--scene-bg:radial-gradient(ellipse at 76% 15%,color-mix(in srgb,var(--accent) 20%,#56658066),transparent 68%),linear-gradient(145deg,#151c35,#28334f);--prayer-ink:#f3f5ff}
+:root #view-home .prayer-card[data-sky]::before,:root #view-home .prayer-card[data-sky]::after{display:none!important}
+:root #view-home .prayer-card #prayerSky{position:absolute;inset:0;height:auto!important;margin:0!important;z-index:0;overflow:hidden;pointer-events:none;opacity:1}
+:root #view-home .prayer-card #prayerSky[hidden]{display:none!important}.prayer-card-top,.prayer-times{position:relative;z-index:1}
+#prayerSky .sky-object{position:absolute;width:30px;height:30px;transform:translate(-50%,-50%)!important;transition:top 1s ease,left 1s ease;filter:drop-shadow(0 0 10px #ffe6a377)}
+#prayerSky .sky-object svg{width:30px;height:30px;overflow:visible;stroke:none}#prayerSky .solar-disc{display:block}#prayerSky .lunar-disc{display:none}.prayer-card[data-sky=night] #prayerSky .solar-disc{display:none}.prayer-card[data-sky=night] #prayerSky .lunar-disc{display:block}.prayer-card[data-sky=night] .sky-object{filter:drop-shadow(0 0 8px #b5c7f14d)}
+#prayerSky .scene-star{position:absolute;display:none;color:#dce7ff;font-size:9px;opacity:.65}.prayer-card[data-sky=night] #prayerSky .scene-star{display:block}.star-a{left:30%;top:18%}.star-b{left:55%;top:28%}
+#homeDate{display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-end;gap:2px 7px;max-width:56%;font-size:calc(10px * var(--ui-scale));line-height:1.6}.calendar-hijri{color:var(--accent-deep)}.calendar-gregorian,.calendar-hijri{white-space:nowrap}
+@media(prefers-reduced-motion:reduce){#prayerSky .sky-object{transition:none}}
+
+#prayerSceneLabel{position:absolute;left:12px;top:7px;font-family:inherit;font-weight:500;font-size:11px;line-height:1.4;color:var(--prayer-ink);opacity:.9;z-index:2}.prayer-card-top>button{max-width:80%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}#prayerSceneLabel:empty{display:none}

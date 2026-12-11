@@ -1,0 +1,44 @@
+[
+  {
+    "file": "qurankarim-fastconformer-mixed.onnx",
+    "url": "https://huggingface.co/TheGreatQuran/QuranKarim-SpeechToText-onnxModel/resolve/76eab42481554dfe2fd837596802af243482a894/qurankarim-fastconformer-mixed.onnx",
+    "bytes": 86983112,
+    "sha256": "e564c8b4ce93ec3e83190ab590caeb093be519133f16864cb611a495fdf48e6b"
+  },
+  {
+    "file": "tokens.txt",
+    "url": "https://huggingface.co/TheGreatQuran/QuranKarim-SpeechToText-onnxModel/resolve/76eab42481554dfe2fd837596802af243482a894/tokens.txt",
+    "bytes": 12858,
+    "sha256": "9b938381a19a69bb279cdcfc299419f25a049ea1de192e0d10317274a0f20074"
+  },
+  {
+    "file": "002001.mp3",
+    "url": "https://everyayah.com/data/Alafasy_128kbps/002001.mp3",
+    "bytes": 123007,
+    "sha256": "34baa62725ec0da5557bc7b1ff7836ef198b3837c8da76859c107947d4c36a6d"
+  },
+  {
+    "file": "112001.mp3",
+    "url": "https://everyayah.com/data/Alafasy_128kbps/112001.mp3",
+    "bytes": 48192,
+    "sha256": "8166d4ae6fbdae1748e215d5b31dbbf246530da0e849f1488ac35316488f1caf"
+  },
+  {
+    "file": "078001.mp3",
+    "url": "https://everyayah.com/data/Alafasy_128kbps/078001.mp3",
+    "bytes": 103362,
+    "sha256": "755187790eff69bc6081a0bc7adf53b3aa03a25003c3813be107c5a6744f842e"
+  },
+  {
+    "file": "009001.mp3",
+    "url": "https://everyayah.com/data/Alafasy_128kbps/009001.mp3",
+    "bytes": 242125,
+    "sha256": "4c512964e1f09023be2c342edfe8a6571d3882ac8276a32606e986fa7102ce2c"
+  },
+  {
+    "file": "036001.mp3",
+    "url": "https://everyayah.com/data/Alafasy_128kbps/036001.mp3",
+    "bytes": 74523,
+    "sha256": "6e91843741709a62839b420e1ef5287ff2fd50414cbb8d4f774071633df7cbfc"
+  }
+]

@@ -1,0 +1,30 @@
+/* Calm home hierarchy: one message per card; intrinsic sizing prevents overlap. */
+#view-home,#view-home *{box-sizing:border-box}
+#view-home .dashboard-heading h1{font-size:calc(18px * var(--ui-scale))!important;font-weight:600}
+#view-home .resume-dashboard strong{font-size:calc(19px * var(--ui-scale))!important;line-height:1.45!important}
+#view-home .home-book-art{width:62px;flex-basis:62px!important;opacity:.65}
+#view-home .resume-cta,#view-home .home-review>.feature-label,#view-home .home-review-start small,#view-home .stats-grid small{display:none!important}
+#view-home .stats-grid{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr));align-items:center;min-height:48px!important;overflow:visible!important;margin:0!important}
+#view-home .stats-grid article{min-width:0!important;padding:3px!important;gap:3px!important}
+#view-home .stats-grid strong{font-size:calc(15px * var(--ui-scale))!important;line-height:1.5!important}
+#view-home #lastRecitationScore{font-size:calc(9px * var(--ui-scale))!important;line-height:2!important}
+#view-home .home-feature-grid{align-items:stretch;gap:9px}
+#view-home .home-feature{min-height:82px!important;height:auto!important;overflow:hidden;padding:10px 12px!important;border-radius:18px!important;gap:4px!important}
+#view-home .home-feature>i{position:absolute;top:10px;inset-inline-end:10px;width:22px;height:22px}
+#view-home .home-feature .feature-label{padding-inline-end:27px;min-height:20px;font-size:calc(10px * var(--ui-scale))!important}
+#view-home .home-feature strong{font-size:calc(13px * var(--ui-scale))!important;line-height:1.5!important}
+#view-home .home-review-start{padding-inline-end:25px;min-height:30px!important}
+#view-home .home-history{min-height:27px!important;font-size:calc(9px * var(--ui-scale))!important;margin-top:auto!important}
+#view-home #homePlanMeta{display:none!important}
+#view-home .home-plan-progress{height:3px;margin-top:auto!important}
+#view-home .daily-verse{border-radius:20px!important}
+#view-home .verse-heading .eyebrow{font-weight:500;color:var(--muted)}
+#view-home .verse-decoration{display:none}
+#view-home .verse-footer{border-top:0!important}
+@media(orientation:portrait) and (min-height:650px){
+#view-home.active{grid-template-rows:auto auto minmax(88px,.85fr) minmax(130px,1.2fr) auto auto!important;gap:10px!important;padding:6px 0 14px!important}
+#view-home .daily-verse,#view-home .resume-dashboard{height:100%!important;min-height:0!important}
+#view-home .home-feature-grid{min-height:82px!important}
+}
+@media(orientation:portrait) and (max-height:700px){#view-home.active{gap:7px!important}#view-home .home-feature{min-height:72px!important;padding:7px 10px!important}#view-home .home-feature-grid{min-height:72px!important}}
+@media(min-width:760px){#view-home .home-feature{display:flex!important;flex-direction:column!important}}

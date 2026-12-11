@@ -1,0 +1,2 @@
+const test=require('node:test'),assert=require('node:assert/strict'),V=require('../dist/wird-assets/recitation-visibility.js');
+test('visibility control has explicit show/hide labels in every supported language',()=>{for(const lang of ['ar','en','fr','tr','id','ur','de','es','it','pt','zh','fil']){assert.ok(V.label(false,lang).length>3);assert.ok(V.label(true,lang).length>3);assert.notEqual(V.label(false,lang),V.label(true,lang));assert.ok(!V.label(false,lang).includes('50'))}});

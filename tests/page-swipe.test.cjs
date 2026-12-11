@@ -1,0 +1,4 @@
+const {test}=require('node:test'),assert=require('node:assert/strict'),vm=require('node:vm'),fs=require('node:fs'),path=require('node:path');const c={};vm.runInNewContext(fs.readFileSync(path.join(__dirname,'../dist/wird-assets/page-swipe.js'),'utf8'),c);const direction=c.WirdSwipe.direction;
+test('RTL page swipes move forward right and back left',()=>{assert.equal(direction({dx:100,dy:5}),1);assert.equal(direction({dx:-100,dy:5}),-1)});
+test('vertical reading scrolls and short taps never turn the page',()=>{assert.equal(direction({dx:30,dy:90}),0);assert.equal(direction({dx:20,dy:2}),0);assert.equal(direction({dx:90,dy:100}),0)});
+test('zoomed page pans are not mistaken for page turns',()=>{assert.equal(direction({dx:150,dy:0,zoom:1.5}),0);assert.equal(direction({dx:150,dy:0,elapsed:1500}),0)});

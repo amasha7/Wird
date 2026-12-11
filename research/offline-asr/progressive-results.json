@@ -1,0 +1,77 @@
+{
+  "warning": "A prefix transcript is provisional. Do not reveal unspoken words based on predicted completions. Desktop test, not phone latency.",
+  "results": [
+    {
+      "verse": "002001",
+      "audio_prefix_seconds": 1,
+      "decode_seconds": 0.039,
+      "recognized": "مَلِفْ"
+    },
+    {
+      "verse": "002001",
+      "audio_prefix_seconds": 2,
+      "decode_seconds": 0.049,
+      "recognized": "ثْلَ"
+    },
+    {
+      "verse": "002001",
+      "audio_prefix_seconds": 3,
+      "decode_seconds": 0.063,
+      "recognized": "الْأَثْام"
+    },
+    {
+      "verse": "002001",
+      "audio_prefix_seconds": 4,
+      "decode_seconds": 0.083,
+      "recognized": "الم"
+    },
+    {
+      "verse": "002001",
+      "audio_prefix_seconds": 5,
+      "decode_seconds": 0.097,
+      "recognized": "الم"
+    },
+    {
+      "verse": "002001",
+      "audio_prefix_seconds": 6,
+      "decode_seconds": 0.113,
+      "recognized": "الم"
+    },
+    {
+      "verse": "078001",
+      "audio_prefix_seconds": 1,
+      "decode_seconds": 0.035,
+      "recognized": "عََمَ"
+    },
+    {
+      "verse": "078001",
+      "audio_prefix_seconds": 2,
+      "decode_seconds": 0.048,
+      "recognized": "عَمَّ يَتََسَ"
+    },
+    {
+      "verse": "078001",
+      "audio_prefix_seconds": 3,
+      "decode_seconds": 0.063,
+      "recognized": "عَمَّ يَتَسَاء"
+    },
+    {
+      "verse": "078001",
+      "audio_prefix_seconds": 4,
+      "decode_seconds": 0.081,
+      "recognized": "عَمَّ يَتَسَاءل"
+    },
+    {
+      "verse": "078001",
+      "audio_prefix_seconds": 5,
+      "decode_seconds": 0.101,
+      "recognized": "عَمَّ يَتَسَاءَلُونَ"
+    },
+    {
+      "verse": "078001",
+      "audio_prefix_seconds": 6,
+      "decode_seconds": 0.112,
+      "recognized": "عَمَّ يَتَسَاءَلُونَ"
+    }
+  ]
+}

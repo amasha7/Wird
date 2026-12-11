@@ -1,0 +1,1 @@
+Archived printed/book UI before interactive-only release. Original published v31 commit: c5a0d73a8276cdf3503f0765b044f936044db0e1. Official SVG collection remains outside deployment at outputs/wird-assets/mushaf (604 pages). Do not include this archive in dist. The active app uses the interactive Quran only.

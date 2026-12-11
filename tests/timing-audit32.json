@@ -1,0 +1,919 @@
+{
+  "checked_at": "2026-11-16",
+  "provider": "MP3Quran API v3; exact catalog server matched to moshaf.id",
+  "scope": "5 surahs per each MP3Quran reader; structural coverage, not human audio listening",
+  "results": [
+    {
+      "reader": "Husary_128kbps",
+      "surah": 1,
+      "read": 118,
+      "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r1/001.mp3",
+      "valid": false,
+      "rows": 6,
+      "verses": 6,
+      "last_seconds": 54.26,
+      "zero_based_verified": true,
+      "valid_after_numbering_normalization": true
+    },
+    {
+      "reader": "Husary_128kbps",
+      "surah": 2,
+      "read": 118,
+      "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r1/002.mp3",
+      "valid": true,
+      "rows": 286,
+      "verses": 286,
+      "last_seconds": 11956.19
+    },
+    {
+      "reader": "Husary_128kbps",
+      "surah": 18,
+      "read": 118,
+      "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r1/018.mp3",
+      "valid": true,
+      "rows": 110,
+      "verses": 110,
+      "last_seconds": 2867.001
+    },
+    {
+      "reader": "Husary_128kbps",
+      "surah": 112,
+      "read": 118,
+      "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r1/112.mp3",
+      "valid": true,
+      "rows": 4,
+      "verses": 4,
+      "last_seconds": 32.84
+    },
+    {
+      "reader": "Husary_128kbps",
+      "surah": 114,
+      "read": 118,
+      "source": "https://cdn.mp3quran.net/audio/mahmoud-husary/r1/114.mp3",
+      "valid": true,
+      "rows": 6,
+      "verses": 6,
+      "last_seconds": 54.341
+    },
+    {
+      "reader": "Alafasy_128kbps",
+      "surah": 1,
+      "read": 123,
+      "source": "https://cdn.mp3quran.net/audio/mishary-alafasy/r1/001.mp3",
+      "valid": true,
+      "rows": 7,
+      "verses": 7,
+      "last_seconds": 51.2
+    },
+    {
+      "reader": "Alafasy_128kbps",
+      "surah": 2,
+      "read": 123,
+      "source": "https://cdn.mp3quran.net/audio/mishary-alafasy/r1/002.mp3",
+      "valid": true,
+      "rows": 286,
+      "verses": 286,
+      "last_seconds": 7539.06
+    },
+    {
+      "reader": "Alafasy_128kbps",
+      "surah": 18,
+      "read": 123,
+      "source": "https://cdn.mp3quran.net/audio/mishary-alafasy/r1/018.mp3",
+      "valid": true,
+      "rows": 110,
+      "verses": 110,
+      "last_seconds": 1994.4
+    },
+    {
+      "reader": "Alafasy_128kbps",
+      "surah": 112,
+      "read": 123,
+      "source": "https://cdn.mp3quran.net/audio/mishary-alafasy/r1/112.mp3",
+      "valid": true,
+      "rows": 4,
+      "verses": 4,
+      "last_seconds": 20.706
+    },
+    {
+      "reader": "Alafasy_128kbps",
+      "surah": 114,
+      "read": 123,
+      "source": "https://cdn.mp3quran.net/audio/mishary-alafasy/r1/114.mp3",
+      "valid": true,
+      "rows": 6,
+      "verses": 6,
+      "last_seconds": 48.82
+    },
+    {
+      "reader": "Minshawy_Murattal_128kbps",
+      "surah": 1,
+      "read": 112,
+      "source": "https://cdn.mp3quran.net/audio/muhammad-minshawi/r1/001.mp3",
+      "valid": true,
+      "rows": 7,
+      "verses": 7,
+      "last_seconds": 51.018
+    },
+    {
+      "reader": "Minshawy_Murattal_128kbps",
+      "surah": 2,
+      "read": 112,
+      "source": "https://cdn.mp3quran.net/audio/muhammad-minshawi/r1/002.mp3",
+      "valid": true,
+      "rows": 286,
+      "verses": 286,
+      "last_seconds": 8211.13
+    },
+    {
+      "reader": "Minshawy_Murattal_128kbps",
+      "surah": 18,
+      "read": 112,
+      "source": "https://cdn.mp3quran.net/audio/muhammad-minshawi/r1/018.mp3",
+      "valid": true,
+      "rows": 110,
+      "verses": 110,
+      "last_seconds": 2095.602
+    },
+    {
+      "reader": "Minshawy_Murattal_128kbps",
+      "surah": 112,
+      "read": 112,
+      "source": "https://cdn.mp3quran.net/audio/muhammad-minshawi/r1/112.mp3",
+      "valid": true,
+      "rows": 4,
+      "verses": 4,
+      "last_seconds": 18.697
+    },
+    {
+      "reader": "Minshawy_Murattal_128kbps",
+      "surah": 114,
+      "read": 112,
+      "source": "https://cdn.mp3quran.net/audio/muhammad-minshawi/r1/114.mp3",
+      "valid": true,
+      "rows": 6,
+      "verses": 6,
+      "last_seconds": 32.182
+    },
+    {
+      "reader": "Abdul_Basit_Murattal_192kbps",
+      "surah": 1,
+      "read": 53,
+      "source": "https://cdn.mp3quran.net/audio/abdulbasit-abdulsamad/r3/001.mp3",
+      "valid": true,
+      "rows": 7,
+      "verses": 7,
+      "last_seconds": 46.304
+    },
+    {
+      "reader": "Abdul_Basit_Murattal_192kbps",
+      "surah": 2,
+      "read": 53,
+      "source": "https://cdn.mp3quran.net/audio/abdulbasit-abdulsamad/r3/002.mp3",
+      "valid": true,
+      "rows": 286,
+      "verses": 286,
+      "last_seconds": 9690.034
+    },
+    {
+      "reader": "Abdul_Basit_Murattal_192kbps",
+      "surah": 18,
+      "read": 53,
+      "source": "https://cdn.mp3quran.net/audio/abdulbasit-abdulsamad/r3/018.mp3",
+      "valid": true,
+      "rows": 110,
+      "verses": 110,
+      "last_seconds": 2331.536
+    },
+    {
+      "reader": "Abdul_Basit_Murattal_192kbps",
+      "surah": 112,
+      "read": 53,
+      "source": "https://cdn.mp3quran.net/audio/abdulbasit-abdulsamad/r3/112.mp3",
+      "valid": true,
+      "rows": 4,
+      "verses": 4,
+      "last_seconds": 17.67
+    },
+    {
+      "reader": "Abdul_Basit_Murattal_192kbps",
+      "surah": 114,
+      "read": 53,
+      "source": "https://cdn.mp3quran.net/audio/abdulbasit-abdulsamad/r3/114.mp3",
+      "valid": true,
+      "rows": 6,
+      "verses": 6,
+      "last_seconds": 33.813
+    },
+    {
+      "reader": "Abdurrahmaan_As-Sudais_192kbps",
+      "surah": 1,
+      "read": 54,
+      "source": "https://cdn.mp3quran.net/audio/abdulrahman-sudais/r1/001.mp3",
+      "valid": true,
+      "rows": 7,
+      "verses": 7,
+      "last_seconds": 32.259
+    },
+    {
+      "reader": "Abdurrahmaan_As-Sudais_192kbps",
+      "surah": 2,
+      "read": 54,
+      "source": "https://cdn.mp3quran.net/audio/abdulrahman-sudais/r1/002.mp3",
+      "valid": true,
+      "rows": 286,
+      "verses": 286,
+      "last_seconds": 5624.38
+    },
+    {
+      "reader": "Abdurrahmaan_As-Sudais_192kbps",
+      "surah": 18,
+      "read": 54,
+      "source": "https://cdn.mp3quran.net/audio/abdulrahman-sudais/r1/018.mp3",
+      "valid": true,
+      "rows": 110,
+      "verses": 110,
+      "last_seconds": 1485.26
+    },
+    {
+      "reader": "Abdurrahmaan_As-Sudais_192kbps",
+      "surah": 112,
+      "read": 54,
+      "source": "https://cdn.mp3quran.net/audio/abdulrahman-sudais/r1/112.mp3",
+      "valid": true,
+      "rows": 4,
+      "verses": 4,
+      "last_seconds": 14.112
+    },
+    {
+      "reader": "Abdurrahmaan_As-Sudais_192kbps",
+      "surah": 114,
+      "read": 54,
+      "source": "https://cdn.mp3quran.net/audio/abdulrahman-sudais/r1/114.mp3",
+      "valid": true,
+      "rows": 6,
+      "verses": 6,
+      "last_seconds": 24.318
+    },
+    {
+      "reader": "MaherAlMuaiqly128kbps",
+      "surah": 1,
+      "read": 102,
+      "source": "https://cdn.mp3quran.net/audio/maher-muaiqly/r1/001.mp3",
+      "valid": false,
+      "rows": 0,
+      "verses": 0,
+      "last_seconds": 0
+    },
+    {
+      "reader": "MaherAlMuaiqly128kbps",
+      "surah": 2,
+      "read": 102,
+      "source": "https://cdn.mp3quran.net/audio/maher-muaiqly/r1/002.mp3",
+      "valid": false,
+      "rows": 0,
+      "verses": 0,
+      "last_seconds": 0
+    },
+    {
+      "reader": "MaherAlMuaiqly128kbps",
+      "surah": 18,
+      "read": 102,
+      "source": "https://cdn.mp3quran.net/audio/maher-muaiqly/r1/018.mp3",
+      "valid": false,
+      "rows": 0,
+      "verses": 0,
+      "last_seconds": 0
+    },
+    {
+      "reader": "MaherAlMuaiqly128kbps",
+      "surah": 112,
+      "read": 102,
+      "source": "https://cdn.mp3quran.net/audio/maher-muaiqly/r1/112.mp3",
+      "valid": false,
+      "rows": 0,
+      "verses": 0,
+      "last_seconds": 0
+    },
+    {
+      "reader": "MaherAlMuaiqly128kbps",
+      "surah": 114,
+      "read": 102,
+      "source": "https://cdn.mp3quran.net/audio/maher-muaiqly/r1/114.mp3",
+      "valid": false,
+      "rows": 0,
+      "verses": 0,
+      "last_seconds": 0
+    },
+    {
+      "reader": "Hudhaify_128kbps",
+      "surah": 1,
+      "read": 74,
+      "source": "https://cdn.mp3quran.net/audio/ali-hudhaifi/r1/001.mp3",
+      "valid": false,
+      "rows": 5,
+      "verses": 5,
+      "last_seconds": 45.73,
+      "zero_based_verified": true,
+      "valid_after_numbering_normalization": true
+    },
+    {
+      "reader": "Hudhaify_128kbps",
+      "surah": 2,
+      "read": 74,
+      "source": "https://cdn.mp3quran.net/audio/ali-hudhaifi/r1/002.mp3",
+      "valid": false,
+      "rows": 285,
+      "verses": 285,
+      "last_seconds": 8296.532,
+      "zero_based_verified": true,
+      "valid_after_numbering_normalization": true
+    },
+    {
+      "reader": "Hudhaify_128kbps",
+      "surah": 18,
+      "read": 74,
+      "source": "https://cdn.mp3quran.net/audio/ali-hudhaifi/r1/018.mp3",
+      "valid": false,
+      "rows": 109,
+      "verses": 109,
+      "last_seconds": 1852.596,
+      "zero_based_verified": true,
+      "valid_after_numbering_normalization": true
+    },
+    {
+      "reader": "Hudhaify_128kbps",
+      "surah": 112,
+      "read": 74,
+      "source": "https://cdn.mp3quran.net/audio/ali-hudhaifi/r1/112.mp3",
+      "valid": false,
+      "rows": 3,
+      "verses": 3,
+      "last_seconds": 16.2,
+      "zero_based_verified": true,
+      "valid_after_numbering_normalization": true
+    },
+    {
+      "reader": "Hudhaify_128kbps",
+      "surah": 114,
+      "read": 74,
+      "source": "https://cdn.mp3quran.net/audio/ali-hudhaifi/r1/114.mp3",
+      "valid": false,
+      "rows": 5,
+      "verses": 5,
+      "last_seconds": 33.318,
+      "zero_based_verified": true,
+      "valid_after_numbering_normalization": true
+    },
+    {
+      "reader": "Abu_Bakr_Ash-Shaatree_128kbps",
+      "surah": 1,
+      "read": 4,
+      "source": "https://cdn.mp3quran.net/audio/abubakr-shatri/r1/001.mp3",
+      "valid": true,
+      "rows": 7,
+      "verses": 7,
+      "last_seconds": 59.62
+    },
+    {
+      "reader": "Abu_Bakr_Ash-Shaatree_128kbps",
+      "surah": 2,
+      "read": 4,
+      "source": "https://cdn.mp3quran.net/audio/abubakr-shatri/r1/002.mp3",
+      "valid": true,
+      "rows": 286,
+      "verses": 286,
+      "last_seconds": 7081.2
+    },
+    {
+      "reader": "Abu_Bakr_Ash-Shaatree_128kbps",
+      "surah": 18,
+      "read": 4,
+      "source": "https://cdn.mp3quran.net/audio/abubakr-shatri/r1/018.mp3",
+      "valid": true,
+      "rows": 110,
+      "verses": 110,
+      "last_seconds": 1826.88
+    },
+    {
+      "reader": "Abu_Bakr_Ash-Shaatree_128kbps",
+      "surah": 112,
+      "read": 4,
+      "source": "https://cdn.mp3quran.net/audio/abubakr-shatri/r1/112.mp3",
+      "valid": true,
+      "rows": 4,
+      "verses": 4,
+      "last_seconds": 18.543
+    },
+    {
+      "reader": "Abu_Bakr_Ash-Shaatree_128kbps",
+      "surah": 114,
+      "read": 4,
+      "source": "https://cdn.mp3quran.net/audio/abubakr-shatri/r1/114.mp3",
+      "valid": true,
+      "rows": 6,
+      "verses": 6,
+      "last_seconds": 30.06
+    },
+    {
+      "reader": "Nasser_Alqatami_128kbps",
+      "surah": 1,
+      "read": 86,
+      "source": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/001.mp3",
+      "valid": true,
+      "rows": 7,
+      "verses": 7,
+      "last_seconds": 38.52
+    },
+    {
+      "reader": "Nasser_Alqatami_128kbps",
+      "surah": 2,
+      "read": 86,
+      "source": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/002.mp3",
+      "valid": true,
+      "rows": 286,
+      "verses": 286,
+      "last_seconds": 7550.9
+    },
+    {
+      "reader": "Nasser_Alqatami_128kbps",
+      "surah": 18,
+      "read": 86,
+      "source": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/018.mp3",
+      "valid": true,
+      "rows": 110,
+      "verses": 110,
+      "last_seconds": 1843.3
+    },
+    {
+      "reader": "Nasser_Alqatami_128kbps",
+      "surah": 112,
+      "read": 86,
+      "source": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/112.mp3",
+      "valid": true,
+      "rows": 4,
+      "verses": 4,
+      "last_seconds": 10.521
+    },
+    {
+      "reader": "Nasser_Alqatami_128kbps",
+      "surah": 114,
+      "read": 86,
+      "source": "https://cdn.mp3quran.net/audio/nasser-qatami/r1/114.mp3",
+      "valid": true,
+      "rows": 6,
+      "verses": 6,
+      "last_seconds": 38.84
+    },
+    {
+      "reader": "Yasser_Dosari",
+      "surah": 1,
+      "read": 92,
+      "source": "https://cdn.mp3quran.net/audio/yasser-dosari/r1/001.mp3",
+      "valid": true,
+      "rows": 7,
+      "verses": 7,
+      "last_seconds": 46.34
+    },
+    {
+      "reader": "Yasser_Dosari",
+      "surah": 2,
+      "read": 92,
+      "source": "https://cdn.mp3quran.net/audio/yasser-dosari/r1/002.mp3",
+      "valid": true,
+      "rows": 286,
+      "verses": 286,
+      "last_seconds": 7245.78
+    },
+    {
+      "reader": "Yasser_Dosari",
+      "surah": 18,
+      "read": 92,
+      "source": "https://cdn.mp3quran.net/audio/yasser-dosari/r1/018.mp3",
+      "valid": true,
+      "rows": 110,
+      "verses": 110,
+      "last_seconds": 1741.88
+    },
+    {
+      "reader": "Yasser_Dosari",
+      "surah": 112,
+      "read": 92,
+      "source": "https://cdn.mp3quran.net/audio/yasser-dosari/r1/112.mp3",
+      "valid": true,
+      "rows": 4,
+      "verses": 4,
+      "last_seconds": 10.668
+    },
+    {
+      "reader": "Yasser_Dosari",
+      "surah": 114,
+      "read": 92,
+      "source": "https://cdn.mp3quran.net/audio/yasser-dosari/r1/114.mp3",
+      "valid": true,
+      "rows": 6,
+      "verses": 6,
+      "last_seconds": 34.4
+    },
+    {
+      "reader": "MP3Quran_5",
+      "surah": 1,
+      "read": 5,
+      "source": "https://cdn.mp3quran.net/audio/ahmad-ajmi/r1/001.mp3",
+      "valid": true,
+      "rows": 7,
+      "verses": 7,
+      "last_seconds": 37.463
+    },
+    {
+      "reader": "MP3Quran_5",
+      "surah": 2,
+      "read": 5,
+      "source": "https://cdn.mp3quran.net/audio/ahmad-ajmi/r1/002.mp3",
+      "valid": true,
+      "rows": 286,
+      "verses": 286,
+      "last_seconds": 6703.906
+    },
+    {
+      "reader": "MP3Quran_5",
+      "surah": 18,
+      "read": 5,
+      "source": "https://cdn.mp3quran.net/audio/ahmad-ajmi/r1/018.mp3",
+      "valid": true,
+      "rows": 110,
+      "verses": 110,
+      "last_seconds": 1621.761
+    },
+    {
+      "reader": "MP3Quran_5",
+      "surah": 112,
+      "read": 5,
+      "source": "https://cdn.mp3quran.net/audio/ahmad-ajmi/r1/112.mp3",
+      "valid": true,
+      "rows": 4,
+      "verses": 4,
+      "last_seconds": 10.043
+    },
+    {
+      "reader": "MP3Quran_5",
+      "surah": 114,
+      "read": 5,
+      "source": "https://cdn.mp3quran.net/audio/ahmad-ajmi/r1/114.mp3",
+      "valid": true,
+      "rows": 6,
+      "verses": 6,
+      "last_seconds": 21.949
+    },
+    {
+      "reader": "MP3Quran_12",
+      "surah": 1,
+      "read": 12,
+      "source": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/001.mp3",
+      "valid": true,
+      "rows": 7,
+      "verses": 7,
+      "last_seconds": 36.98
+    },
+    {
+      "reader": "MP3Quran_12",
+      "surah": 2,
+      "read": 12,
+      "source": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/002.mp3",
+      "valid": true,
+      "rows": 286,
+      "verses": 286,
+      "last_seconds": 7031.7
+    },
+    {
+      "reader": "MP3Quran_12",
+      "surah": 18,
+      "read": 12,
+      "source": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/018.mp3",
+      "valid": true,
+      "rows": 110,
+      "verses": 110,
+      "last_seconds": 2207.96
+    },
+    {
+      "reader": "MP3Quran_12",
+      "surah": 112,
+      "read": 12,
+      "source": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/112.mp3",
+      "valid": true,
+      "rows": 4,
+      "verses": 4,
+      "last_seconds": 15.498
+    },
+    {
+      "reader": "MP3Quran_12",
+      "surah": 114,
+      "read": 12,
+      "source": "https://cdn.mp3quran.net/audio/idrees-abkar/r1/114.mp3",
+      "valid": true,
+      "rows": 6,
+      "verses": 6,
+      "last_seconds": 29.7
+    },
+    {
+      "reader": "MP3Quran_20",
+      "surah": 1,
+      "read": 20,
+      "source": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/001.mp3",
+      "valid": true,
+      "rows": 7,
+      "verses": 7,
+      "last_seconds": 40.52
+    },
+    {
+      "reader": "MP3Quran_20",
+      "surah": 2,
+      "read": 20,
+      "source": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/002.mp3",
+      "valid": true,
+      "rows": 286,
+      "verses": 286,
+      "last_seconds": 6207.3
+    },
+    {
+      "reader": "MP3Quran_20",
+      "surah": 18,
+      "read": 20,
+      "source": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/018.mp3",
+      "valid": true,
+      "rows": 110,
+      "verses": 110,
+      "last_seconds": 1778.76
+    },
+    {
+      "reader": "MP3Quran_20",
+      "surah": 112,
+      "read": 20,
+      "source": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/112.mp3",
+      "valid": true,
+      "rows": 4,
+      "verses": 4,
+      "last_seconds": 17.745
+    },
+    {
+      "reader": "MP3Quran_20",
+      "surah": 114,
+      "read": 20,
+      "source": "https://cdn.mp3quran.net/audio/khalid-jalil/r1/114.mp3",
+      "valid": true,
+      "rows": 6,
+      "verses": 6,
+      "last_seconds": 26.52
+    },
+    {
+      "reader": "MP3Quran_31",
+      "surah": 1,
+      "read": 31,
+      "source": "https://cdn.mp3quran.net/audio/saud-shuraim/r1/001.mp3",
+      "valid": true,
+      "rows": 7,
+      "verses": 7,
+      "last_seconds": 37.303
+    },
+    {
+      "reader": "MP3Quran_31",
+      "surah": 2,
+      "read": 31,
+      "source": "https://cdn.mp3quran.net/audio/saud-shuraim/r1/002.mp3",
+      "valid": true,
+      "rows": 286,
+      "verses": 286,
+      "last_seconds": 5221.518
+    },
+    {
+      "reader": "MP3Quran_31",
+      "surah": 18,
+      "read": 31,
+      "source": "https://cdn.mp3quran.net/audio/saud-shuraim/r1/018.mp3",
+      "valid": true,
+      "rows": 110,
+      "verses": 110,
+      "last_seconds": 1283.519
+    },
+    {
+      "reader": "MP3Quran_31",
+      "surah": 112,
+      "read": 31,
+      "source": "https://cdn.mp3quran.net/audio/saud-shuraim/r1/112.mp3",
+      "valid": true,
+      "rows": 4,
+      "verses": 4,
+      "last_seconds": 11.866
+    },
+    {
+      "reader": "MP3Quran_31",
+      "surah": 114,
+      "read": 31,
+      "source": "https://cdn.mp3quran.net/audio/saud-shuraim/r1/114.mp3",
+      "valid": true,
+      "rows": 6,
+      "verses": 6,
+      "last_seconds": 22.362
+    },
+    {
+      "reader": "MP3Quran_81",
+      "surah": 1,
+      "read": 81,
+      "source": "https://cdn.mp3quran.net/audio/fares-abbad/r1/001.mp3",
+      "valid": true,
+      "rows": 7,
+      "verses": 7,
+      "last_seconds": 43.06
+    },
+    {
+      "reader": "MP3Quran_81",
+      "surah": 2,
+      "read": 81,
+      "source": "https://cdn.mp3quran.net/audio/fares-abbad/r1/002.mp3",
+      "valid": true,
+      "rows": 286,
+      "verses": 286,
+      "last_seconds": 6773.9
+    },
+    {
+      "reader": "MP3Quran_81",
+      "surah": 18,
+      "read": 81,
+      "source": "https://cdn.mp3quran.net/audio/fares-abbad/r1/018.mp3",
+      "valid": true,
+      "rows": 110,
+      "verses": 110,
+      "last_seconds": 1627.54
+    },
+    {
+      "reader": "MP3Quran_81",
+      "surah": 112,
+      "read": 81,
+      "source": "https://cdn.mp3quran.net/audio/fares-abbad/r1/112.mp3",
+      "valid": true,
+      "rows": 4,
+      "verses": 4,
+      "last_seconds": 15.519
+    },
+    {
+      "reader": "MP3Quran_81",
+      "surah": 114,
+      "read": 81,
+      "source": "https://cdn.mp3quran.net/audio/fares-abbad/r1/114.mp3",
+      "valid": true,
+      "rows": 6,
+      "verses": 6,
+      "last_seconds": 30.072
+    },
+    {
+      "reader": "MP3Quran_109",
+      "surah": 1,
+      "read": 109,
+      "source": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/001.mp3",
+      "valid": true,
+      "rows": 7,
+      "verses": 7,
+      "last_seconds": 58.12
+    },
+    {
+      "reader": "MP3Quran_109",
+      "surah": 2,
+      "read": 109,
+      "source": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/002.mp3",
+      "valid": true,
+      "rows": 286,
+      "verses": 286,
+      "last_seconds": 8623.7
+    },
+    {
+      "reader": "MP3Quran_109",
+      "surah": 18,
+      "read": 109,
+      "source": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/018.mp3",
+      "valid": true,
+      "rows": 110,
+      "verses": 110,
+      "last_seconds": 1975.52
+    },
+    {
+      "reader": "MP3Quran_109",
+      "surah": 112,
+      "read": 109,
+      "source": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/112.mp3",
+      "valid": true,
+      "rows": 4,
+      "verses": 4,
+      "last_seconds": 23.772
+    },
+    {
+      "reader": "MP3Quran_109",
+      "surah": 114,
+      "read": 109,
+      "source": "https://cdn.mp3quran.net/audio/muhammad-ayyub/r1/114.mp3",
+      "valid": true,
+      "rows": 6,
+      "verses": 6,
+      "last_seconds": 48.9
+    },
+    {
+      "reader": "MP3Quran_217",
+      "surah": 1,
+      "read": 217,
+      "source": "https://cdn.mp3quran.net/audio/bandar-baleela/r1/001.mp3",
+      "valid": true,
+      "rows": 7,
+      "verses": 7,
+      "last_seconds": 35.58
+    },
+    {
+      "reader": "MP3Quran_217",
+      "surah": 2,
+      "read": 217,
+      "source": "https://cdn.mp3quran.net/audio/bandar-baleela/r1/002.mp3",
+      "valid": true,
+      "rows": 286,
+      "verses": 286,
+      "last_seconds": 6327.72
+    },
+    {
+      "reader": "MP3Quran_217",
+      "surah": 18,
+      "read": 217,
+      "source": "https://cdn.mp3quran.net/audio/bandar-baleela/r1/018.mp3",
+      "valid": true,
+      "rows": 110,
+      "verses": 110,
+      "last_seconds": 1449.1
+    },
+    {
+      "reader": "MP3Quran_217",
+      "surah": 112,
+      "read": 217,
+      "source": "https://cdn.mp3quran.net/audio/bandar-baleela/r1/112.mp3",
+      "valid": true,
+      "rows": 4,
+      "verses": 4,
+      "last_seconds": 19.215
+    },
+    {
+      "reader": "MP3Quran_217",
+      "surah": 114,
+      "read": 217,
+      "source": "https://cdn.mp3quran.net/audio/bandar-baleela/r1/114.mp3",
+      "valid": true,
+      "rows": 6,
+      "verses": 6,
+      "last_seconds": 35.9
+    },
+    {
+      "reader": "MP3Quran_221",
+      "surah": 1,
+      "read": 221,
+      "source": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/001.mp3",
+      "valid": true,
+      "rows": 7,
+      "verses": 7,
+      "last_seconds": 41.68
+    },
+    {
+      "reader": "MP3Quran_221",
+      "surah": 2,
+      "read": 221,
+      "source": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/002.mp3",
+      "valid": true,
+      "rows": 286,
+      "verses": 286,
+      "last_seconds": 8591.9
+    },
+    {
+      "reader": "MP3Quran_221",
+      "surah": 18,
+      "read": 221,
+      "source": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/018.mp3",
+      "valid": true,
+      "rows": 110,
+      "verses": 110,
+      "last_seconds": 2251.22
+    },
+    {
+      "reader": "MP3Quran_221",
+      "surah": 112,
+      "read": 221,
+      "source": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/112.mp3",
+      "valid": true,
+      "rows": 4,
+      "verses": 4,
+      "last_seconds": 16.274
+    },
+    {
+      "reader": "MP3Quran_221",
+      "surah": 114,
+      "read": 221,
+      "source": "https://cdn.mp3quran.net/audio/raad-kurdi/r1/114.mp3",
+      "valid": true,
+      "rows": 6,
+      "verses": 6,
+      "last_seconds": 32.0
+    }
+  ]
+}

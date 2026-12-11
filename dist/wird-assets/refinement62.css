@@ -1,0 +1,68 @@
+/* Interface typography follows the selected language; Quran font containers stay independent. */
+@font-face{font-family:Montserrat;src:url(fonts/montserrat-latin.woff2) format('woff2');font-weight:100 900;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:Montserrat;src:url(fonts/montserrat-latin-ext.woff2) format('woff2');font-weight:100 900;font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Wird Urdu';src:url(fonts/noto-sans-arabic.woff2) format('woff2');font-weight:100 900;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+0870-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FEFC}
+@layer wirdRefine57{
+:root{--interface-font:Cairo,Tahoma,Arial,sans-serif;--interface-leading:1.7}
+:root:not(:lang(ar)):not(:lang(ur)):not(:lang(zh)){--interface-font:Montserrat,Cairo,Arial,sans-serif;--interface-leading:1.55}
+:root:lang(ur){--interface-font:'Wird Urdu',Cairo,Tahoma,sans-serif;--interface-leading:1.9}
+:root:lang(zh){--interface-font:'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',Cairo,sans-serif;--interface-leading:1.75}
+:root .language-options [lang=ur]{font-family:'Wird Urdu',Cairo,sans-serif!important}
+:root .language-options [lang=zh]{font-family:'PingFang SC','Microsoft YaHei',sans-serif!important}
+:root :is(.practice-action,.practice-copy,.practice-copy strong,.practice-copy small,.practice-heading,.practice-heading h1,.practice-tabs button,.practice-stats small,.field,.button,.dialog-heading h2,.wird-plan h3,.reciter-choice strong,.app-bottom-nav button,.plan-status){min-width:0!important;white-space:normal!important;overflow-wrap:anywhere;word-break:normal;hyphens:auto;line-height:var(--interface-leading)!important}
+:root :is(.practice-copy strong,.practice-copy small,.practice-heading h1,.dialog-heading h2){text-wrap:pretty}
+:root .practice-action,:root #homePractice .practice-action{height:auto!important;max-height:none!important;aspect-ratio:auto!important}
+:root .practice-copy{overflow:visible!important;flex:1 1 auto!important}
+:root .practice-symbol{flex-shrink:0!important}
+:root .practice-tabs{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr));align-items:stretch}
+:root .practice-tabs button{width:100%!important;height:auto!important;padding:9px 5px!important}
+:root .app-bottom-nav button{height:auto!important;min-height:48px;overflow:visible!important;padding:5px 3px!important}
+:root .app-bottom-nav button span{white-space:normal!important;overflow-wrap:anywhere;line-height:1.35!important;text-overflow:clip!important;overflow:visible!important;font-size:clamp(11px,calc(11px * var(--ui-scale,1)),16px)!important}
+:root .app-bottom-nav button svg{flex-shrink:0}
+:root .plan-two,:root .range-fields{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+:root .field :is(input,select){min-width:0!important;max-width:100%!important;width:100%!important}
+:root .compact-review-location,:root .compact-review-row small{font-family:var(--interface-font)!important;line-height:var(--interface-leading)!important}
+:root:not(:lang(ar)):not(:lang(ur)) :is(.practice-copy strong,.practice-copy small,.practice-tabs button,.practice-stats small){letter-spacing:0!important}
+:root:not(:lang(ar)):not(:lang(ur)) #homePractice .home-practice-top strong{font-size:calc(20px * var(--ui-scale,1))!important}
+:root:not(:lang(ar)):not(:lang(ur)) #homePractice :is(.home-practice-shortcuts,.home-learning-blocks){grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr))!important}
+:root:not(:lang(ar)):not(:lang(ur)) #homePractice :is(.home-practice-shortcuts,.home-learning-blocks) .practice-action{flex-direction:row!important;align-items:center!important;padding:14px!important;gap:12px!important}
+:root:not(:lang(ar)):not(:lang(ur)) #homePractice .practice-copy strong{font-size:calc(15px * var(--ui-scale,1))!important}
+:root:not(:lang(ar)):not(:lang(ur)) #homePractice .practice-copy small{font-size:calc(12px * var(--ui-scale,1))!important}
+:root:not(:lang(ar)):not(:lang(ur)) #homePractice .practice-symbol{width:38px!important;height:38px!important;flex-basis:38px!important}
+:root:not(:lang(ar)):not(:lang(ur)) .practice-hero{grid-template-columns:minmax(0,1fr)!important}
+:root:not(:lang(ar)):not(:lang(ur)) .practice-hero>.practice-button{grid-column:1!important;grid-row:auto!important;width:100%!important;max-width:none!important;margin-top:8px!important}
+:root:not(:lang(ar)):not(:lang(ur)) :is(.dialog-heading h2,.practice-heading h1){line-height:1.4!important}
+:root:lang(zh) :is(.practice-copy,.practice-tabs button,.dialog-heading h2){line-break:strict;hyphens:none}
+:root #voiceTestStage .test-stage-header{grid-template-columns:34px minmax(0,1fr)!important}
+:root #voiceTestStage #testPeek{grid-column:1/-1!important;grid-row:3!important;justify-self:center}
+:root #tajweedBeta #betaPeek{margin-block:9px!important}
+@media(max-width:340px){:root .practice-tabs{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+
+
+:root .app-bottom-nav{height:auto!important;min-height:66px!important;align-items:stretch!important}
+:root .app-bottom-nav button span{hyphens:none!important;font-size:clamp(11px,calc(10px * var(--ui-scale,1)),13px)!important}
+:root .app-bottom-nav button{justify-content:center!important}
+@media(max-width:360px){:root .app-bottom-nav button span{font-size:11px!important}}
+
+:root #homePractice .home-practice-top .practice-action{overflow:hidden!important}
+:root #view-home .dashboard-heading{display:grid!important;grid-template-columns:minmax(0,1fr)!important;gap:5px!important;align-items:start!important;text-align:start!important}
+:root #view-home .dashboard-heading>div{width:100%!important;max-width:none!important;min-width:0!important}
+:root #homeGreeting{display:block!important;width:100%!important;max-width:none!important;height:auto!important;max-height:none!important;white-space:normal!important;overflow:visible!important;text-overflow:clip!important;-webkit-line-clamp:unset!important;line-clamp:unset!important;font-size:calc(20px * var(--ui-scale,1))!important;line-height:1.5!important;overflow-wrap:anywhere;hyphens:auto}
+:root #homeSimpleDate{justify-content:flex-start!important;max-width:100%!important;width:100%!important;flex-wrap:wrap!important;font-size:clamp(11px,calc(11px * var(--ui-scale,1)),14px)!important;line-height:1.6!important}
+
+@media(max-width:600px){:root:not(:lang(ar)):not(:lang(ur)) .practice-tabs{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+:root:lang(ar) #homeGreeting,:root:lang(ur) #homeGreeting{line-height:1.8!important}
+:root #homeInsightsOpen small{line-height:var(--interface-leading)!important}
+
+/* Display preferences must never resurrect hidden controls or alter listening layout. */
+:root .recitation-visibility-toggle:not([hidden]){display:inline-flex!important;align-items:center;justify-content:center;gap:7px!important;width:auto!important;height:auto!important;min-height:40px!important;min-width:0!important;max-width:100%;padding:8px 11px!important;border:1px solid color-mix(in srgb,var(--accent) 40%,var(--line))!important;border-radius:13px!important;background:color-mix(in srgb,var(--accent) 8%,var(--card))!important;color:var(--accent-deep,var(--accent))!important;font-family:var(--interface-font)!important;font-size:clamp(12px,calc(12px * var(--ui-scale,1)),18px)!important;line-height:1.5!important;white-space:normal!important;text-align:center;cursor:pointer}
+:root .recitation-visibility-toggle svg{width:19px;height:19px;flex:0 0 19px;stroke:currentColor;fill:none;stroke-width:1.7}
+:root .recitation-visibility-toggle span{min-width:0;overflow-wrap:anywhere}
+:root .recitation-visibility-toggle[aria-pressed=true]{background:color-mix(in srgb,var(--accent) 23%,var(--card))!important;border-color:var(--accent)!important;box-shadow:inset 0 0 0 1px var(--accent)}
+:root #readerDock[data-mode=recite] .dock-heading{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;gap:8px!important;width:100%!important;align-items:center!important}
+:root #readerDock[data-mode=recite] #dockTitle{display:flex!important;flex-direction:column!important;align-items:center!important;gap:2px!important;min-width:0!important;width:100%!important}
+:root #readerDock[data-mode=recite] #dockTitle :is(strong,small){width:100%!important;max-width:100%!important;white-space:normal!important;text-align:center!important;overflow:visible!important;text-overflow:clip!important;overflow-wrap:anywhere;line-height:1.5!important}
+:root #readerDock[data-mode=recite] #dockPeek:not([hidden]){width:100%!important;max-width:none!important;min-height:54px!important;font-size:clamp(12px,calc(11px * var(--ui-scale,1)),14px)!important;line-height:1.3!important}
+:root:lang(ur) #readerDock[data-mode=recite] #dockPeek:not([hidden]){min-height:66px!important;line-height:1.7!important}
+:root #readerDock[hidden],:root .recitation-visibility-toggle[hidden],:root #readerDock #dockPeek[hidden],:root #readerDock:not([data-mode=recite]) #dockPeek{display:none!important}
+}
