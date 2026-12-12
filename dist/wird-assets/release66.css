@@ -18,3 +18,23 @@
 :root dialog#recitationReportDialog #recitationReportBody button.v66-review-all{display:block!important;width:100%!important;margin:12px 0 4px!important;min-height:44px!important;border-radius:14px!important;border:1.5px solid var(--accent)!important;background:transparent!important;color:var(--accent)!important;font-weight:700!important}
 :root dialog#recitationReportDialog #recitationReportBody button.v66-review-all[hidden]{display:none!important}
 }
+@layer wirdRefine57{
+/* V66: the bottom of the Mushaf can scroll clear of the floating player / recitation bar. */
+:root #mushafContent{padding-bottom:calc(var(--v66-dock-clear,0px) + 14px)!important;scroll-padding-bottom:var(--v66-dock-clear,0px)}
+/* V66: wider screens get a centred, wider home instead of a narrow column. */
+@media (min-width:600px){
+:root #view-home{max-width:min(880px,100%)!important;width:100%;margin-inline:auto!important;align-items:stretch!important}
+:root #view-home>.dashboard-heading{align-self:start}
+:root #view-home>.sanctuary{align-self:start;min-width:280px}
+:root #homePractice{width:100%}
+}
+@media (min-width:900px){
+:root #view-home{max-width:880px!important;width:100%;margin-inline:auto!important;align-items:stretch!important}
+:root #view-home>.dashboard-heading{align-self:start}
+:root #view-home>.sanctuary{align-self:start;min-width:280px}
+:root #homePractice{width:100%}
+:root #view-home #homePractice{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:12px!important}
+:root #view-home #homePractice>.home-practice-top{grid-column:1/-1!important}
+:root #view-home #homePractice>:is(.home-practice-shortcuts,.home-learning-blocks){display:contents!important}
+}
+}
