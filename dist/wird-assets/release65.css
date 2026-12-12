@@ -1,0 +1,29 @@
+/* V65 interface pass. Inside the earliest-declared layer so these !important rules outrank the older refinement layers,
+   and loaded last so they win inside it. No font-family or Quran-text rules here. */
+@layer wirdRefine57{
+/* The reader header keeps search, surah and the theme switch; colours and language live in «المزيد». Bigger touch target. */
+:root .app.reader-primary .topbar .appearance-controls [data-appearance=palette],
+:root .app.reader-primary .topbar .appearance-controls [data-appearance=language]{display:none!important}
+:root .app.reader-primary .topbar .appearance-controls [data-appearance=theme]{min-width:40px!important;min-height:40px!important;width:40px!important;height:40px!important}
+
+/* Dialogs no longer repeat the appearance strip; the menu keeps it because it is the settings hub. */
+:root dialog:not(#menuDialog) .dialog-appearance>.appearance-controls{display:none!important}
+:root dialog:not(#menuDialog) .dialog-appearance:not(:has(>:not(.appearance-controls))){display:none!important}
+
+/* Dark mode: the main call to action keeps a dark gradient so white text stays readable. */
+:root.dark .practice-primary,:root.dark #homePractice .home-practice-top .practice-action{background:linear-gradient(125deg,color-mix(in srgb,var(--accent) 45%,#17121d),color-mix(in srgb,var(--accent) 70%,#17121d))!important;color:#fff!important}
+:root.dark :is(.practice-primary,#homePractice .home-practice-top .practice-action) :is(strong,small){color:#fff!important}
+:root.dark :is(.practice-primary,#homePractice .home-practice-top .practice-action) small{opacity:.86}
+
+/* The centre Mushaf tab is only filled when it is the open view. */
+:root .app-bottom-nav .central-recitation:not(.active) i{background:transparent!important;box-shadow:none!important;border-color:transparent!important}
+
+/* Selects match the cards instead of the browser's white box. */
+:root :is(.app,dialog) select{appearance:none;-webkit-appearance:none;background-color:var(--ui-surface,var(--card))!important;color:var(--ink)!important;border:1px solid var(--ui-border,var(--line))!important;border-radius:14px!important;min-height:46px;padding-inline:14px 34px!important;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2379639e' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E")!important;background-size:16px 16px!important;background-repeat:no-repeat!important;background-position:left 12px center!important}
+:root[dir=ltr] :is(.app,dialog) select,:root:not(:lang(ar)):not(:lang(ur)) :is(.app,dialog) select{background-position:right 12px center!important}
+:root :is(.app,dialog) select:focus-visible{outline:2px solid var(--ui-ring,var(--accent))!important;outline-offset:2px}
+
+/* The selected verse is a quiet tint rather than a heavy box around every word. */
+:root .mushaf-word.selected-ayah{background:color-mix(in srgb,var(--accent) 7%,transparent)!important;box-shadow:inset 0 -2px 0 color-mix(in srgb,var(--accent) 45%,transparent)!important;border-radius:4px!important}
+:root.dark .mushaf-word.selected-ayah{background:color-mix(in srgb,var(--accent) 16%,transparent)!important;box-shadow:inset 0 -2px 0 color-mix(in srgb,var(--accent) 60%,transparent)!important}
+}

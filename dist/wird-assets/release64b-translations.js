@@ -711,3 +711,5 @@ rows.forEach(r=>L.forEach((l,i)=>{const v=r[i+1];if(!v)return;const d=T[l]=T[l]|
 ["السبت","Saturday","Samedi","Cumartesi","Sabtu","ہفتہ","Samstag","Sábado","Sabato","Sábado","星期六","Sabado"],
 ["الأحد","Sunday","Dimanche","Pazar","Minggu","اتوار","Sonntag","Domingo","Domenica","Domingo","星期日","Linggo"]];
 rows.forEach(r=>L.forEach((l,i)=>{const d=T[l]=T[l]||{};if(!(r[0] in d))d[r[0]]=r[i+1]}))})();
+/* V65: the home card now reads «من قبل» instead of the colloquial «قبل كده»; carry every translation over. */
+(()=>{const T=window.WirdTranslations,o='من الآيات التي سمّعتها قبل كده',n='من الآيات التي سمّعتها من قبل';for(const l in T)if(T[l][o]&&!T[l][n])T[l][n]=T[l][o]})();
