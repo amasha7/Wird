@@ -1,0 +1,43 @@
+@layer wirdRefine57{
+/* V72: on the phone Mushaf, the bottom bar folds into the player: one calm bar on the screen edge.
+   The sections open from the bar's grid button, and close again when reading resumes. */
+:root .app.v72-bar:not(.v72-nav-open) .app-bottom-nav{display:none!important}
+:root .app.v72-bar.v72-nav-open .app-bottom-nav{animation:v72Up .18s ease-out}
+@keyframes v72Up{from{transform:translateY(12px);opacity:0}to{transform:none;opacity:1}}
+:root .app.v72-bar #readerDock[data-mode=listen]{left:0!important;right:0!important;bottom:0!important;width:auto!important;max-width:none!important;margin:0!important;
+display:grid!important;grid-template-columns:minmax(0,1fr) auto auto!important;align-items:center!important;column-gap:4px!important;row-gap:0!important;
+padding:9px 10px calc(8px + env(safe-area-inset-bottom,0px)) 14px!important;min-height:0!important;
+border-radius:0!important;border:0!important;border-top:1px solid var(--line)!important;
+background:color-mix(in srgb,var(--paper,#fff) 94%,transparent)!important;-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);box-shadow:0 -6px 18px rgba(0,0,0,.04)!important}
+:root .app.v72-bar.v72-nav-open #readerDock[data-mode=listen]{border-bottom:1px solid var(--line)!important}
+:root .app.v72-bar #readerDock[data-mode=listen]>:not(.dock-heading,#dockAudioActions,#dockSeekRow,#v72Nav){display:none!important}
+:root .app.v72-bar #readerDock[data-mode=listen]>.dock-heading{grid-column:1;grid-row:1;min-width:0;margin:0!important;padding:0!important;height:auto!important}
+:root .app.v72-bar #readerDock[data-mode=listen] #dockPeek{display:none!important}
+:root .app.v72-bar #readerDock[data-mode=listen] #dockTitle{display:flex!important;flex-direction:column!important;align-items:flex-start!important;justify-content:center!important;gap:2px!important;min-width:0;max-width:100%!important;height:auto!important;min-height:38px;padding:0!important;text-align:start;background:none!important;border:0!important;box-shadow:none!important}
+:root .app.v72-bar #readerDock[data-mode=listen] #dockTitle strong{font-size:14px!important;font-weight:700!important;line-height:1.25!important;max-width:100%!important;width:auto!important;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+:root .app.v72-bar #readerDock[data-mode=listen] #dockTitle small{font-size:12px!important;line-height:1.25!important;margin:0!important;color:var(--muted)!important;opacity:1!important;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+:root .app.v72-bar #readerDock[data-mode=listen] #dockTitle small::before{content:none!important}
+:root .app.v72-bar #readerDock[data-mode=listen] #dockAudioActions{grid-column:2;grid-row:1;display:flex!important;align-items:center!important;gap:0!important;margin:0!important;padding:0!important;height:auto!important;background:none!important;border:0!important;box-shadow:none!important}
+:root .app.v72-bar #readerDock[data-mode=listen] :is(#dockBack,#dockForward){display:none!important}
+:root .app.v72-bar #readerDock[data-mode=listen] :is(#dockPreviousAyah,#dockNextAyah,#v72Nav){width:38px!important;height:38px!important;min-width:38px!important;min-height:38px!important;padding:0!important;border-radius:12px!important;background:transparent!important;border:0!important;box-shadow:none!important;color:var(--ink)!important;display:grid!important;place-items:center!important}
+:root .app.v72-bar #readerDock[data-mode=listen] :is(#dockPreviousAyah,#dockNextAyah) span{display:none!important}
+:root .app.v72-bar #readerDock[data-mode=listen] :is(#dockPreviousAyah,#dockNextAyah) svg{width:19px!important;height:19px!important}
+:root .app.v72-bar #readerDock[data-mode=listen] #dockPlay{width:42px!important;height:42px!important;min-width:42px!important;min-height:42px!important;margin:0 2px!important;padding:0!important;border-radius:50%!important;border:0!important;background:var(--accent)!important;color:#fff!important;box-shadow:none!important;filter:none!important}
+:root .app.v72-bar #readerDock[data-mode=listen] #dockPlay span{display:none!important}
+:root .app.v72-bar #readerDock[data-mode=listen] #dockPlay svg{width:18px!important;height:18px!important}
+:root .app.v72-bar #readerDock[data-mode=listen] #v72Nav{grid-column:3;grid-row:1;margin-inline-start:2px!important;border-inline-start:1px solid var(--line)!important;border-radius:0!important;width:44px!important;color:var(--muted)!important}
+:root .app.v72-bar #readerDock[data-mode=listen] #v72Nav svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.8}
+:root .app.v72-bar.v72-nav-open #readerDock[data-mode=listen] #v72Nav{color:var(--accent)!important}
+:root .app.v72-bar.v72-nav-open #readerDock[data-mode=listen] #v72Nav svg{fill:color-mix(in srgb,var(--accent) 18%,transparent)}
+/* Progress: a thin line along the top edge of the bar, still draggable. */
+:root .app.v72-bar #readerDock[data-mode=listen] #dockSeekRow{position:absolute!important;left:0;right:0;top:-6px;height:12px!important;margin:0!important;padding:0!important;display:flex!important;align-items:center;background:none!important}
+:root .app.v72-bar #readerDock[data-mode=listen] #dockSeekRow :is(#dockElapsed,#dockDuration){display:none!important}
+:root .app.v72-bar #readerDock[data-mode=listen] #dockSeek{-webkit-appearance:none;appearance:none;width:100%!important;height:12px!important;margin:0!important;padding:0!important;background:transparent!important;cursor:pointer}
+:root .app.v72-bar #readerDock[data-mode=listen] #dockSeek::-webkit-slider-runnable-track{height:2px;border-radius:0;background:linear-gradient(var(--v72-dir,to left),var(--accent) var(--v72-p,0%),transparent var(--v72-p,0%))}
+:root .app.v72-bar #readerDock[data-mode=listen] #dockSeek::-moz-range-track{height:2px;background:transparent}
+:root .app.v72-bar #readerDock[data-mode=listen] #dockSeek::-moz-range-progress{height:2px;background:var(--accent)}
+:root .app.v72-bar #readerDock[data-mode=listen] #dockSeek::-webkit-slider-thumb{-webkit-appearance:none;width:10px;height:10px;margin-top:-4px;border-radius:50%;background:var(--accent);border:0;opacity:0;transition:opacity .15s}
+:root .app.v72-bar #readerDock[data-mode=listen] #dockSeek::-moz-range-thumb{width:10px;height:10px;border-radius:50%;background:var(--accent);border:0;opacity:0}
+:root .app.v72-bar #readerDock[data-mode=listen] #dockSeek:is(:hover,:active,:focus-visible)::-webkit-slider-thumb{opacity:1}
+:root .app.v72-bar #readerDock[data-mode=listen] #dockSeek:is(:hover,:active,:focus-visible)::-moz-range-thumb{opacity:1}
+}

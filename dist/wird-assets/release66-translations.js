@@ -2,7 +2,9 @@
    FIX rows replace a wrong earlier translation; ADD rows fill only keys a language does not have yet. */
 (()=>{const T=window.WirdTranslations=window.WirdTranslations||{},L=['en','fr','tr','id','ur','de','es','it','pt','zh','fil'];
 const FIX=[["تقرير التسميع","Recitation report","Rapport de récitation","Okuma raporu","Laporan setoran","تلاوت کی رپورٹ","Rezitationsbericht","Informe de recitación","Rapporto di recitazione","Relatório de recitação","背诵报告","Ulat ng pagbigkas"]];
-const ADD=[["بداية الجزء {n}","Start of juz {n}","Début du juz {n}","{n}. cüzün başı","Awal juz {n}","پارہ {n} کا آغاز","Beginn von Dschuz {n}","Inicio del yuz {n}","Inizio del juz {n}","Início do juz {n}","第{n}卷开始","Simula ng juz {n}"],
+const ADD=[["الأقسام","Sections","Sections","Bölümler","Bagian","حصے","Bereiche","Secciones","Sezioni","Seções","栏目","Mga seksyon"],
+["إخفاء الأقسام","Hide sections","Masquer les sections","Bölümleri gizle","Sembunyikan bagian","حصے چھپائیں","Bereiche ausblenden","Ocultar secciones","Nascondi sezioni","Ocultar seções","隐藏栏目","Itago ang mga seksyon"],
+["بداية الجزء {n}","Start of juz {n}","Début du juz {n}","{n}. cüzün başı","Awal juz {n}","پارہ {n} کا آغاز","Beginn von Dschuz {n}","Inicio del yuz {n}","Inizio del juz {n}","Início do juz {n}","第{n}卷开始","Simula ng juz {n}"],
 ["الحزب {n}","Hizb {n}","Hizb {n}","{n}. hizb","Hizb {n}","حزب {n}","Hizb {n}","Hizb {n}","Hizb {n}","Hizb {n}","第{n}段","Hizb {n}"],
 ["بداية الحزب {n}","Start of hizb {n}","Début du hizb {n}","{n}. hizbin başı","Awal hizb {n}","حزب {n} کا آغاز","Beginn von Hizb {n}","Inicio del hizb {n}","Inizio dell'hizb {n}","Início do hizb {n}","第{n}段开始","Simula ng hizb {n}"],
 ["ربع الحزب {n}","Quarter of hizb {n}","Quart du hizb {n}","{n}. hizbin çeyreği","Seperempat hizb {n}","حزب {n} کا ربع","Viertel von Hizb {n}","Cuarto del hizb {n}","Quarto dell'hizb {n}","Quarto do hizb {n}","第{n}段四分之一","Ikaapat ng hizb {n}"],
