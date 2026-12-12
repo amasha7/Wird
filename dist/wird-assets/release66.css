@@ -1,0 +1,20 @@
+@layer wirdRefine57{
+/* V66: where to start, and how far the recitation has come. */
+:root .mushaf-word.type-word.v66-next{border-radius:8px;box-shadow:0 0 0 2px color-mix(in srgb,var(--accent) 55%,transparent)!important;animation:v66pulse 1.8s ease-in-out infinite}
+@keyframes v66pulse{50%{box-shadow:0 0 0 5px color-mix(in srgb,var(--accent) 18%,transparent)}}
+@media (prefers-reduced-motion:reduce){:root .mushaf-word.type-word.v66-next{animation:none}}
+:root #readerDock .v66-progress{display:flex;align-items:center;gap:10px;padding:2px 4px 6px;width:100%;box-sizing:border-box}
+:root #readerDock .v66-progress[hidden]{display:none!important}
+:root #readerDock .v66-track{flex:1;height:6px;border-radius:99px;background:color-mix(in srgb,var(--accent) 14%,transparent);overflow:hidden}
+:root #readerDock .v66-track i{display:block;height:100%;border-radius:inherit;background:var(--accent);transition:width .35s ease}
+:root #readerDock .v66-progress small{font-size:12px;white-space:nowrap;opacity:.8;font-variant-numeric:tabular-nums}
+:root #readerDock #dockFeedback.v66-hide{display:none!important}
+:root #readerDock[data-mode=recite] #dockMic{width:58px!important;height:58px!important;min-width:58px!important}
+:root #readerDock[data-mode=recite] #dockMic svg{width:26px;height:26px}
+}
+@layer wirdRefine57{
+:root #recitationReportBody .compact-review-location[data-key]{display:flex;align-items:center;justify-content:space-between;gap:8px}
+:root dialog#recitationReportDialog #recitationReportBody button.v66-again{font:inherit!important;font-size:12px!important;font-weight:600!important;padding:4px 12px!important;min-height:32px!important;width:auto!important;border-radius:99px!important;border:1px solid color-mix(in srgb,var(--accent) 35%,transparent)!important;background:color-mix(in srgb,var(--accent) 8%,transparent)!important;color:var(--accent)!important;cursor:pointer;box-shadow:none!important}
+:root dialog#recitationReportDialog #recitationReportBody button.v66-review-all{display:block!important;width:100%!important;margin:12px 0 4px!important;min-height:44px!important;border-radius:14px!important;border:1.5px solid var(--accent)!important;background:transparent!important;color:var(--accent)!important;font-weight:700!important}
+:root dialog#recitationReportDialog #recitationReportBody button.v66-review-all[hidden]{display:none!important}
+}
