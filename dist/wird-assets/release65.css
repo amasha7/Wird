@@ -26,4 +26,50 @@
 /* The selected verse is a quiet tint rather than a heavy box around every word. */
 :root .mushaf-word.selected-ayah{background:color-mix(in srgb,var(--accent) 7%,transparent)!important;box-shadow:inset 0 -2px 0 color-mix(in srgb,var(--accent) 45%,transparent)!important;border-radius:4px!important}
 :root.dark .mushaf-word.selected-ayah{background:color-mix(in srgb,var(--accent) 16%,transparent)!important;box-shadow:inset 0 -2px 0 color-mix(in srgb,var(--accent) 60%,transparent)!important}
+
+/* ---------- Home order: what you come back to every day first ---------- */
+:root #view-home>.dashboard-heading{order:0!important}
+:root #view-home>#homeTodayWird{order:1!important}
+:root #view-home>.sanctuary{order:2!important}
+:root #view-home>#homePractice{order:3!important}
+:root #view-home>#homeInsightsOpen{order:4!important}
+:root #view-home>#homeReviewWeek{order:5!important}
+:root #view-home>.v65-empty{display:none!important}
+:root .home-today-wird{display:grid;gap:12px;padding:16px 18px;border-radius:22px;background:var(--ui-surface,var(--card));border:1px solid var(--ui-border,var(--line));box-shadow:var(--home-shadow,none)}
+:root .home-today-wird[hidden]{display:none!important}
+:root .today-wird-head{display:flex;align-items:center;gap:12px}
+:root .today-wird-head>div{display:grid;gap:2px;min-width:0}
+:root .today-wird-head small{color:var(--accent);font-weight:600}
+:root .today-wird-head strong{font-size:1.08em;color:var(--ink)}
+:root .today-wird-detail{color:var(--muted);font-size:.86em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+:root .today-wird-icon{flex:none;display:grid;place-items:center;width:42px;height:42px;border-radius:14px;background:color-mix(in srgb,var(--accent) 12%,transparent);color:var(--accent)}
+:root .today-wird-icon svg{width:22px;height:22px}
+:root .home-today-wird progress{width:100%;height:8px;appearance:none;-webkit-appearance:none;border:0;border-radius:99px;overflow:hidden;background:color-mix(in srgb,var(--accent) 12%,transparent)}
+:root .home-today-wird progress::-webkit-progress-bar{background:color-mix(in srgb,var(--accent) 12%,transparent)}
+:root .home-today-wird progress::-webkit-progress-value{background:var(--accent);border-radius:99px}
+:root .home-today-wird progress::-moz-progress-bar{background:var(--accent);border-radius:99px}
+:root .today-wird-actions{display:flex;align-items:center;justify-content:space-between;gap:10px}
+:root .today-wird-start{min-height:44px;padding-inline:20px!important}
+:root .today-wird-start.is-done{background:color-mix(in srgb,var(--accent) 14%,transparent)!important;color:var(--accent-deep,var(--accent))!important}
+:root.dark .today-wird-start.is-done{color:#fff!important}
+:root .today-wird-all{background:none!important;border:0!important;color:var(--accent)!important;font-weight:600;min-height:44px;padding-inline:6px}
+
+/* ---------- Goals: templates ---------- */
+:root .wird-templates{display:grid;gap:10px;margin-block:4px 10px}
+:root .wird-templates-title,:root .wird-templates-or{margin:0;color:var(--muted);font-size:.9em}
+:root .wird-template-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+:root #view-goals .wird-template-grid button{min-height:48px!important;padding:8px 10px!important;border-radius:14px!important;border:1px solid var(--ui-border,var(--line))!important;background:color-mix(in srgb,var(--accent) 8%,var(--ui-surface,var(--card)))!important;color:var(--ink)!important;font-weight:600!important;line-height:1.3!important;box-shadow:none!important}
+:root #view-goals .wird-template-grid button:hover{background:color-mix(in srgb,var(--accent) 15%,var(--ui-surface,var(--card)))!important}
+:root .wird-templates.has-plans .wird-templates-title{display:none}
+:root .plan-filter[hidden]{display:none!important}
+
+/* ---------- «المزيد» groups ---------- */
+:root #menuDialog .menu-group-title{grid-column:1/-1;margin:14px 4px 2px;font-size:.82em;font-weight:700;color:var(--muted);letter-spacing:0}
+:root #menuDialog .menu-group-title:first-of-type{margin-top:4px}
+:root #menuDialog .v65-icon{display:inline-grid;place-items:center}
+:root #menuDialog .v65-icon svg{width:20px;height:20px}
+
+/* The four home shortcuts share one surface; colour no longer varies without meaning. */
+:root #homePractice :is(.home-practice-shortcuts,.home-learning-blocks) .practice-action{background:color-mix(in srgb,var(--accent) 6%,var(--ui-surface,var(--card)))!important;border-color:var(--ui-border,var(--line))!important}
+:root.dark #homePractice :is(.home-practice-shortcuts,.home-learning-blocks) .practice-action{background:color-mix(in srgb,var(--accent) 10%,#1c1a20)!important}
 }
