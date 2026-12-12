@@ -57,7 +57,7 @@ new MutationObserver(()=>sync()).observe(body,{childList:true,subtree:true});syn
 
 /* V66: keep the last Mushaf lines readable: reserve the part of the page the floating dock covers. */
 (()=>{const dock=document.querySelector('#readerDock'),content=document.querySelector('#mushafContent');if(!dock||!content)return;
-let last=-1;function fit(){const d=dock.getBoundingClientRect(),c=content.getBoundingClientRect(),shown=d.height>0&&getComputedStyle(dock).display!=='none'&&getComputedStyle(dock).visibility!=='hidden';
+let last=-1;function fit(){if(document.querySelector('.app.v68-immersive'))return;const d=dock.getBoundingClientRect(),c=content.getBoundingClientRect(),shown=d.height>0&&getComputedStyle(dock).display!=='none'&&getComputedStyle(dock).visibility!=='hidden';
  const clear=shown&&c.height>0?Math.max(0,Math.round(c.bottom-d.top)):0;if(clear!==last){last=clear;content.style.setProperty('--v66-dock-clear',clear+'px')}}
 const ro=new ResizeObserver(fit);ro.observe(dock);ro.observe(content);addEventListener('resize',fit);
 new MutationObserver(fit).observe(document.querySelector('.app')||document.body,{attributes:true,attributeFilter:['class','data-mode','hidden','data-idle']});

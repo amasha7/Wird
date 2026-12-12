@@ -1,0 +1,25 @@
+@layer wirdRefine57{
+/* V68: more room for the Mushaf. */
+
+/* Immersive reading: scrolling down moves the player and the bottom bar out of the way; scrolling up or tapping brings them back. */
+:root .app .app-bottom-nav{transition:margin .28s ease,opacity .2s ease,transform .28s ease}
+:root .app #readerDock{transition:transform .28s ease,opacity .2s ease}
+:root .app.v68-immersive .app-bottom-nav{margin-bottom:calc(-1 * var(--v68-nav-h,80px))!important;transform:translateY(100%);opacity:0;pointer-events:none}
+:root .app.v68-immersive #readerDock{transform:translateY(calc(100% + 24px))!important;opacity:0;pointer-events:none}
+:root .app.v68-immersive #floatingMotion:not(.font-open):not([data-open=true]){opacity:0!important;pointer-events:none!important}
+@media (prefers-reduced-motion:reduce){:root .app .app-bottom-nav,:root .app #readerDock{transition:none}}
+
+/* Player: icons speak for themselves; the labels stay as accessible names. */
+:root #readerDock[data-mode=listen] #dockAudioActions .dock-action:not(.dock-primary)>span{position:absolute!important;width:1px!important;height:1px!important;overflow:hidden!important;clip:rect(0 0 0 0)!important;white-space:nowrap!important}
+:root #readerDock[data-mode=listen] #dockAudioActions .dock-action:not(.dock-primary){min-height:40px!important;justify-content:center!important}
+:root #readerDock[data-mode=listen] #dockAudioActions .dock-action:not(.dock-primary) svg{width:22px;height:22px}
+
+/* Lighter mark for the selected verse, so the page keeps its shape. */
+:root .mushaf-word.selected-ayah{background:transparent!important;box-shadow:inset 0 -2px 0 color-mix(in srgb,var(--accent) 42%,transparent)!important;border-radius:0!important}
+:root.dark .mushaf-word.selected-ayah{background:transparent!important;box-shadow:inset 0 -2px 0 color-mix(in srgb,var(--accent) 60%,transparent)!important}
+
+/* The side controls stay out of the text until touched. */
+:root #floatingMotion[data-awake=false]:not(.font-open):not([data-open=true]):not(:focus-within){opacity:.3!important}
+/* Short landscape screens: the top bar folds away too while reading. */
+@media (max-height:500px){:root .app.v68-immersive .topbar{display:none!important}}
+}
