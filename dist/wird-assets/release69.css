@@ -1,0 +1,50 @@
+@layer wirdRefine57{
+/* V69: a calmer first-run screen: three short choices, a live preview, and the button always in reach. */
+:root dialog#fontWelcome{display:none}
+:root dialog#fontWelcome[open]{display:flex!important;flex-direction:column!important;gap:0!important;width:min(440px,calc(100vw - 24px))!important;max-height:calc(100dvh - 24px)!important;padding:22px 20px 0!important;overflow:hidden auto!important;overscroll-behavior:contain;border-radius:28px!important;--v69-bg:color-mix(in srgb,var(--accent) 3%,#fff);background:var(--v69-bg)!important;box-shadow:0 24px 70px rgba(30,20,45,.22)!important;text-align:start!important}
+:root dialog#fontWelcome::backdrop{background:color-mix(in srgb,var(--accent) 22%,rgba(20,16,28,.55));backdrop-filter:blur(6px)}
+
+:root #fontWelcome .welcome-flower{display:grid!important;place-items:center;width:40px;height:40px;margin:0 0 10px!important;border-radius:14px;background:color-mix(in srgb,var(--accent) 12%,transparent);color:var(--accent);font-size:18px!important;line-height:1}
+:root #fontWelcome .eyebrow{display:block;font-size:13px!important;color:var(--accent)!important;margin:0 0 2px!important;letter-spacing:0}
+:root #fontWelcome h1{font-size:26px!important;line-height:1.3!important;margin:0 0 18px!important}
+
+:root #fontWelcome .v69-label{display:block;font-size:13px;font-weight:600;color:color-mix(in srgb,currentColor 62%,transparent);margin:0 0 8px}
+:root #fontWelcome .welcome-name{display:flex!important;flex-direction:column;gap:8px;font-size:13px!important;font-weight:600;color:color-mix(in srgb,currentColor 62%,transparent);margin:0 0 18px!important}
+:root #fontWelcome .welcome-name input{min-height:48px!important;border-radius:14px!important;font-size:16px!important;padding:0 14px!important;color:var(--ink,inherit);font-weight:400;border:1.5px solid color-mix(in srgb,var(--accent) 18%,transparent)!important;background:color-mix(in srgb,var(--accent) 3%,transparent)!important;box-shadow:none!important}
+:root #fontWelcome .welcome-name input:focus{border-color:var(--accent)!important;outline:none}
+
+:root #fontWelcome .welcome-palettes{display:grid!important;grid-template-columns:repeat(9,minmax(0,1fr));gap:6px!important;justify-items:center;margin:0 0 18px!important;padding:6px!important}
+:root #fontWelcome .welcome-palettes button{width:min(30px,100%)!important;aspect-ratio:1;height:auto!important;min-width:0!important;min-height:0!important;padding:0!important;border-radius:50%!important;background:var(--swatch)!important;border:0!important;box-shadow:0 0 0 2px var(--ui-surface,#fff),0 0 0 3px transparent!important;transition:box-shadow .15s ease,transform .15s ease}
+:root #fontWelcome .welcome-palettes button[aria-pressed=true]{box-shadow:0 0 0 3px var(--ui-surface,#fff),0 0 0 5px var(--swatch)!important;transform:scale(1.04)}
+
+/* The long explanation becomes one short hint under the size choice. */
+:root #fontWelcome .scroll-dialog-flow>p:not(.v69-hint){display:none!important}
+:root #fontWelcome .welcome-size-options{display:grid!important;grid-template-columns:repeat(3,1fr)!important;gap:6px!important;padding:4px!important;margin:0!important;border-radius:16px;background:color-mix(in srgb,var(--accent) 7%,transparent)}
+:root #fontWelcome .welcome-size-options button{display:flex!important;flex-direction:row!important;align-items:baseline!important;justify-content:center!important;gap:6px!important;min-height:48px!important;height:auto!important;padding:6px 4px!important;border:0!important;border-radius:12px!important;background:transparent!important;box-shadow:none!important;color:inherit!important}
+:root #fontWelcome .welcome-size-options button b{font-size:16px!important;line-height:1!important;margin:0!important}
+:root #fontWelcome .welcome-size-options [data-ui-size=medium] b{font-size:20px!important}
+:root #fontWelcome .welcome-size-options [data-ui-size=large] b{font-size:25px!important}
+:root #fontWelcome .welcome-size-options button span{font-size:14px!important;margin:0!important}
+:root #fontWelcome .welcome-size-options button.active{background:var(--ui-surface,#fff)!important;color:var(--accent)!important;box-shadow:0 2px 8px rgba(40,30,60,.1)!important;font-weight:700}
+:root #fontWelcome .v69-hint{font-size:12px!important;margin:6px 2px 14px!important;color:color-mix(in srgb,currentColor 55%,transparent)!important;line-height:1.5!important}
+
+:root #fontWelcome .font-preview{margin:0 0 16px!important;padding:14px 16px!important;border:0!important;border-radius:18px!important;background:color-mix(in srgb,var(--accent) 6%,transparent)!important;box-shadow:none!important;text-align:start}
+:root #fontWelcome .font-preview>small{display:block;font-size:12px!important;margin:0 0 4px!important;color:color-mix(in srgb,currentColor 55%,transparent)}
+:root #fontWelcome .font-preview>p[lang=ar]{margin:0!important;line-height:1.9!important}
+:root #fontWelcome .font-preview>span{display:block;font-size:12px!important;margin-top:2px;color:var(--accent)}
+:root #fontWelcome .font-preview>p:not([lang]){display:none!important}
+
+/* The button stays visible on short screens. */
+:root #fontWelcome .v69-footer{position:sticky;bottom:0;margin:auto -20px 0;padding:12px 20px calc(16px + env(safe-area-inset-bottom));background:linear-gradient(to top,var(--v69-bg,#fff) 78%,transparent)}
+:root #fontWelcome .v69-footer #fontWelcomeContinue{position:static;margin:0!important;width:100%!important;min-height:52px!important;border-radius:16px!important;padding:0 16px!important;background:var(--accent)!important;color:#fff!important;font-size:16px!important;font-weight:700!important;box-shadow:none!important}
+:root #fontWelcome .scroll-dialog-flow>small{display:none!important}
+:root #fontWelcome .scroll-dialog-flow{display:flex!important;flex-direction:column!important;min-height:100%;padding:0!important;margin:0!important}
+:root #fontWelcome .scroll-dialog-flow>*{flex-shrink:0!important}
+
+:root.dark dialog#fontWelcome[open]{--v69-bg:#1d1824;background:#1d1824!important}
+:root.dark #fontWelcome .v69-footer{background:linear-gradient(to top,#1d1824 78%,transparent)}
+:root.dark #fontWelcome .welcome-palettes button{box-shadow:0 0 0 2px #1d1824,0 0 0 3px transparent!important}
+:root.dark #fontWelcome .welcome-palettes button[aria-pressed=true]{box-shadow:0 0 0 3px #1d1824,0 0 0 5px var(--swatch)!important}
+:root.dark #fontWelcome .welcome-size-options button.active{background:#2b2434!important}
+:root.dark #fontWelcome .v69-footer #fontWelcomeContinue{background:color-mix(in srgb,var(--accent) 58%,#17121d)!important;color:#fff!important}
+}
