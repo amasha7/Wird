@@ -1,0 +1,29 @@
+@layer wirdRefine57{
+/* V74: backup and privacy dialogs. */
+:root dialog.v74-dialog{width:min(440px,calc(100vw - 24px))!important;max-height:min(86vh,720px)!important;padding:0!important;overflow:hidden!important;display:none}
+:root dialog.v74-dialog[open]{display:flex!important;flex-direction:column!important;background:var(--paper,#fff)!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;color:var(--ink)!important}
+:root dialog.v74-dialog::backdrop{background:rgba(20,16,28,.42)}
+:root dialog.v74-dialog :is(.v74-body,.dialog-heading){-webkit-mask-image:none!important;mask-image:none!important}
+:root dialog.v74-dialog .dialog-heading{flex:0 0 auto;padding:16px 18px 8px!important;margin:0!important;display:flex;align-items:center;justify-content:space-between;gap:10px}
+:root dialog.v74-dialog .dialog-heading h2{margin:0!important;font-size:19px!important}
+:root dialog.v74-dialog .v74-close svg{width:20px;height:20px}
+:root dialog.v74-dialog .v74-body{overflow:auto;padding:12px 18px 18px;display:flex;flex-direction:column;gap:10px}
+:root dialog.v74-dialog .v74-lead{margin:0 0 4px!important;color:var(--muted);font-size:14px;line-height:1.7}
+:root dialog.v74-dialog .v74-row{display:flex!important;align-items:center;gap:12px;width:100%;min-height:62px;padding:10px 14px!important;border:1px solid var(--line)!important;border-radius:16px!important;background:var(--paper,#fff)!important;color:var(--ink)!important;text-align:start;cursor:pointer;box-shadow:none!important;font:inherit}
+:root dialog.v74-dialog .v74-row:hover{border-color:color-mix(in srgb,var(--accent) 40%,var(--line))!important}
+:root dialog.v74-dialog .v74-row>svg{flex:0 0 24px;width:24px;height:24px;color:var(--accent)}
+:root dialog.v74-dialog .v74-row span{display:flex;flex-direction:column;gap:2px;min-width:0}
+:root dialog.v74-dialog .v74-row b{font-size:15px;font-weight:700}
+:root dialog.v74-dialog .v74-row small{font-size:12.5px;color:var(--muted)}
+:root dialog.v74-dialog .v74-status{min-height:1.4em;margin:0!important;font-size:13px;color:var(--accent)}
+:root dialog.v74-dialog .v74-erase{align-self:center;margin-top:6px!important;padding:8px 14px!important;border:0!important;background:none!important;box-shadow:none!important;color:#b3261e!important;font:inherit;font-size:14px!important;text-decoration:underline;text-underline-offset:3px;cursor:pointer;min-height:40px}
+:root dialog.v74-dialog .v74-erase:disabled{opacity:.4;cursor:default}
+:root dialog.v74-dialog .v74-privacy section{padding:12px 0;border-bottom:1px solid var(--line)}
+:root dialog.v74-dialog .v74-privacy section:last-of-type{border-bottom:0}
+:root dialog.v74-dialog .v74-privacy h3{margin:0 0 4px!important;font-size:15px!important;font-weight:700}
+:root dialog.v74-dialog .v74-privacy p{margin:0!important;font-size:14px;line-height:1.75;color:var(--muted)}
+:root dialog.v74-dialog .v74-more{font-size:13px!important;padding-top:6px}
+:root dialog.v74-dialog .v74-more a{color:var(--accent)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) dialog.v74-dialog .v74-erase{color:#f2b8b5!important}}
+:root[data-theme=dark] dialog.v74-dialog .v74-erase,:root .dark dialog.v74-dialog .v74-erase{color:#f2b8b5!important}
+}
