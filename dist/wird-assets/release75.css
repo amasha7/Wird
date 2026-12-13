@@ -1,0 +1,55 @@
+@layer wirdRefine57{
+/* V75: «ورد اليوم» on the home screen, and the memorization method setup. */
+:root #view-home .v75-today{display:flex;flex-direction:column;gap:2px;margin:0 0 14px;padding:12px 14px;border:1px solid var(--line);border-radius:22px;background:var(--paper,#fff);box-shadow:0 4px 18px rgba(0,0,0,.035)}
+:root #view-home .v75-today[hidden]{display:none!important}
+:root #view-home .v75-head{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:0 2px 4px}
+:root #view-home .v75-head h2{margin:0!important;font-size:16px!important;font-weight:700}
+:root #view-home .v75-link{display:inline-flex;align-items:center;gap:4px;min-height:36px;padding:0 6px!important;border:0!important;background:none!important;box-shadow:none!important;color:var(--accent)!important;font:inherit;font-size:13px!important;cursor:pointer}
+:root #view-home .v75-link svg{width:15px;height:15px}
+:root #view-home .v75-row{display:grid;grid-template-columns:34px minmax(0,1fr);grid-template-areas:"i t" "i a";column-gap:10px;row-gap:8px;align-items:center;padding:10px 0;border-top:1px solid var(--line)}
+:root #view-home .v75-head+.v75-row{border-top:0}
+:root #view-home .v75-icon{grid-area:i;align-self:start;display:grid;place-items:center;width:34px;height:34px;border-radius:11px;background:color-mix(in srgb,var(--accent) 11%,transparent);color:var(--accent);font-style:normal}
+:root #view-home .v75-icon svg{width:18px;height:18px}
+:root #view-home .v75-text{grid-area:t;display:flex;flex-direction:column;gap:1px;min-width:0}
+:root #view-home .v75-text b{font-size:14.5px;font-weight:700}
+:root #view-home .v75-text small{font-size:12.5px;color:var(--muted);line-height:1.5}
+:root #view-home .v75-actions{grid-area:a;display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+:root #view-home .v75-go{min-height:36px;padding:0 14px!important;border-radius:12px!important;border:0!important;background:var(--accent)!important;color:#fff!important;font:inherit;font-size:13.5px!important;font-weight:700;box-shadow:none!important;cursor:pointer}
+:root #view-home .v75-go.v75-soft{background:color-mix(in srgb,var(--accent) 12%,transparent)!important;color:var(--accent)!important}
+:root #view-home .v75-tick{display:grid;place-items:center;width:36px;height:36px;margin-inline-start:auto;padding:0!important;border-radius:50%!important;border:1.5px solid var(--line)!important;background:transparent!important;color:transparent!important;box-shadow:none!important;cursor:pointer}
+:root #view-home .v75-tick svg{width:18px;height:18px}
+:root #view-home .v75-tick:hover{color:var(--muted)!important}
+:root #view-home .v75-tick[aria-pressed=true]{background:var(--accent)!important;border-color:var(--accent)!important;color:#fff!important}
+:root #view-home .v75-done .v75-text b{color:var(--muted)}
+:root #view-home .v75-done .v75-go{opacity:.55}
+:root #view-home .v75-done .v75-icon{background:var(--accent);color:#fff}
+:root #view-home .v75-note{margin:4px 0 0!important;font-size:12.5px;color:var(--muted)}
+:root dialog.v75-setup fieldset{margin:0;padding:0;border:0;display:flex;flex-direction:column;gap:8px}
+:root dialog.v75-setup legend{padding:0;margin-bottom:6px;font-size:14px;font-weight:700}
+:root dialog.v75-setup .v75-form{gap:16px}
+:root dialog.v75-setup .v75-chips{display:flex;flex-wrap:wrap;gap:6px}
+:root dialog.v75-setup .v75-chip{position:relative;cursor:pointer}
+:root dialog.v75-setup .v75-chip input{position:absolute;opacity:0;pointer-events:none}
+:root dialog.v75-setup .v75-chip span{display:inline-flex;align-items:center;min-height:38px;padding:0 14px;border:1px solid var(--line);border-radius:12px;font-size:13.5px;background:var(--paper,#fff)}
+:root dialog.v75-setup .v75-chip input:checked+span{border-color:var(--accent);background:color-mix(in srgb,var(--accent) 12%,transparent);color:var(--accent);font-weight:700}
+:root dialog.v75-setup .v75-chip input:focus-visible+span{outline:2px solid var(--accent);outline-offset:2px}
+:root dialog.v75-setup .v75-where{display:grid;grid-template-columns:minmax(0,1fr) 88px;gap:8px}
+:root dialog.v75-setup .v75-where :is(select,input){min-height:42px;padding:0 10px;border:1px solid var(--line);border-radius:12px;background:var(--paper,#fff);color:var(--ink);font:inherit;font-size:14px;width:100%}
+:root dialog.v75-setup .v75-hint{font-size:12.5px;color:var(--muted)}
+:root dialog.v75-setup .v75-buttons{display:flex;flex-direction:column;gap:6px;position:sticky;bottom:-18px;padding:10px 0 4px;background:var(--paper,#fff)}
+:root dialog.v75-setup .v75-save{min-height:48px;border:0!important;border-radius:14px!important;background:var(--accent)!important;color:#fff!important;font:inherit;font-size:15px!important;font-weight:700;cursor:pointer}
+:root dialog.v75-setup .v75-stop{min-height:40px;border:0!important;background:none!important;color:var(--muted)!important;font:inherit;font-size:13.5px!important;text-decoration:underline;cursor:pointer}
+}
+@layer wirdRefine57{
+:root dialog#recitationReportDialog button.v75-share{display:flex!important;align-items:center;justify-content:center;gap:8px}
+:root dialog#recitationReportDialog button.v75-share[hidden]{display:none!important}
+:root dialog#recitationReportDialog button.v75-share svg{width:19px;height:19px;flex:0 0 19px}
+}
+@layer wirdRefine57{
+:root dialog#reciterPickerDialog .v75-sleep{margin:0 0 12px;padding:12px 14px;border:1px solid var(--line);border-radius:16px;background:var(--paper,#fff)}
+:root dialog#reciterPickerDialog .v75-sleep h3{margin:0 0 8px!important;font-size:14px!important;font-weight:700}
+:root dialog#reciterPickerDialog .v75-sleep h3 small{font-weight:400;color:var(--accent);font-size:12.5px}
+:root dialog#reciterPickerDialog .v75-sleep-chips{display:flex;flex-wrap:wrap;gap:6px}
+:root dialog#reciterPickerDialog .v75-sleep-chips button{min-height:36px;padding:0 12px!important;border:1px solid var(--line)!important;border-radius:11px!important;background:transparent!important;color:var(--ink)!important;font:inherit;font-size:13px!important;box-shadow:none!important;cursor:pointer}
+:root dialog#reciterPickerDialog .v75-sleep-chips button[aria-pressed=true]{border-color:var(--accent)!important;background:color-mix(in srgb,var(--accent) 12%,transparent)!important;color:var(--accent)!important;font-weight:700}
+}
